@@ -80,7 +80,7 @@ export function packageJsonLd(pkg: PackageDoc) {
       applicationCategory: "DeveloperApplication",
       operatingSystem:
         pkg.category === "shared-library"
-          ? ".NET 8, .NET 9, .NET 10"
+          ? ".NET 8, .NET 9, .NET 10, .NET 11"
           : pkg.slug === "plugin-wpf-mvvmexpress" || pkg.slug === "plugin-winui-mvvmexpress"
           ? "Windows"
           : pkg.slug === "plugin-avalonia-mvvmexpress"

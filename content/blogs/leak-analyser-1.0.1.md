@@ -15,7 +15,7 @@ This post is the walkthrough: detect-only in Debug, disconnect handlers when you
 
 ## What LeakAnalyser is
 
-LeakAnalyser is a liveness test for **.NET MAUI** pages and views on Android, iOS, Mac Catalyst, and Windows. MIT licensed. It targets `net10.0`, `net10.0-android` (API 21+), `net10.0-ios` and `net10.0-maccatalyst` (15+), and `net10.0-windows` (10.0.17763+; the Windows TFM is included when the package is packed on Windows).
+LeakAnalyser is a liveness test for **.NET MAUI** pages and views on Android, iOS, Mac Catalyst, and Windows. MIT licensed. It targets `net10.0`, `net10.0-android` (API 24+), `net10.0-ios` and `net10.0-maccatalyst` (15+), and `net10.0-windows` (10.0.17763+; the Windows TFM is included when the package is packed on Windows).
 
 It does one job: report that a finished view is still rooted. A profiler tells you why.
 

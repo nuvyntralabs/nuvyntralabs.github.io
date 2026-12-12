@@ -7,8 +7,8 @@ export const wpfVisualStudioMarketplaceSearch =
   "https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.Wpf-MVVMExpres-Visual-Studio";
 
 export const wpfMvvmExpressStatus = {
-  version: "1.0.0",
-  note: "Current NuGet is 1.0.0: first stable WPF family. Frame navigation, dialogs, validation, pagination, templates, and Visual Studio Code / Visual Studio wrappers. Core targets net10.0 and does not reference WPF or MAUI. Host / Navigation / Dialogs target net10.0-windows10.0.17763.0 with UseWPF. This is not Plugin.Maui.MVVMExpress — there is no PackageReference between the families. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth are out of 1.0.",
+  version: "1.0.1",
+  note: "Current NuGet is 1.0.1: first stable WPF family. Frame navigation, dialogs, validation, pagination, templates, and Visual Studio Code / Visual Studio wrappers. Core targets net11.0 and does not reference WPF or MAUI. Host / Navigation / Dialogs target net11.0-windows10.0.17763.0 with UseWPF. This is not Plugin.Maui.MVVMExpress — there is no PackageReference between the families. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth are out of 1.0.",
 } as const;
 
 export const wpfPackageFamily: { name: string; purpose: string; status: string; nuget: string | null }[] = [
@@ -71,7 +71,7 @@ export const wpfComposeWith = [
   {
     name: "Plugin.Maui.HttpForge",
     slug: "plugin-maui-httpforge",
-    why: "Source-generated typed REST client. Core is net10.0 — a WPF ViewModel can consume the same client library.",
+    why: "Source-generated typed REST client. Core targets net10.0 and net11.0 — a WPF ViewModel can consume the same client library.",
   },
   {
     name: "CommunityToolkit.Mvvm",
@@ -89,7 +89,7 @@ export const wpfTechnicalSections: DocSection[] = [
       {
         type: "callout",
         title: "1.0.0",
-        text: "Current packages are 1.0.0 (2026-09-09). First stable WPF family. Public APIs match the Core contract documented in API-DESIGN.md: ObservableModel, ViewModel, commands, AsyncState, Outcome, INavigator, UseAuth<TChallenge>(), Frame navigation, dialogs, validation, pagination, templates, and Marketplace IDE wrappers. Host / Navigation / Dialogs target net10.0-windows10.0.17763.0 with UseWPF. Core, Validation, Pagination, and Testing stay net10.0. This is not a type-forward of Plugin.Maui.MVVMExpress.* — namespaces start with Plugin.Wpf.MVVMExpress. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth wait for a later release.",
+        text: "Current packages are 1.0.0 (2026-09-09). First stable WPF family. Public APIs match the Core contract documented in API-DESIGN.md: ObservableModel, ViewModel, commands, AsyncState, Outcome, INavigator, UseAuth<TChallenge>(), Frame navigation, dialogs, validation, pagination, templates, and Marketplace IDE wrappers. Host / Navigation / Dialogs target net11.0-windows10.0.17763.0 with UseWPF. Core, Validation, Pagination, and Testing stay net11.0. This is not a type-forward of Plugin.Maui.MVVMExpress.* — namespaces start with Plugin.Wpf.MVVMExpress. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth wait for a later release.",
       },
       {
         type: "p",
@@ -167,7 +167,7 @@ export const wpfTechnicalSections: DocSection[] = [
          (forms, pipeline, scopes, cache,
           SectionHost; no WPF, no MAUI)
 
-Plugin.Wpf.MVVMExpress.Testing              net10.0 fakes
+Plugin.Wpf.MVVMExpress.Testing              net11.0 fakes
 Plugin.Wpf.MVVMExpress.Templates            dotnet new wpf-mvvmexpress`,
       },
       {
@@ -400,7 +400,7 @@ dotnet test MyApp.Tests`,
       },
       {
         type: "p",
-        text: "The template is a Frame host that starts on LoginPage, then ResetAsync to HomeViewModel after sign-in, plus details, a form, and a net10.0 test project. Demo sign-in: demo@mvvmexpress.dev / secret. Register your own IAuthState for production tokens.",
+        text: "The template is a Frame host that starts on LoginPage, then ResetAsync to HomeViewModel after sign-in, plus details, a form, and a net11.0 test project. Demo sign-in: demo@mvvmexpress.dev / secret. Register your own IAuthState for production tokens.",
       },
       {
         type: "code",
@@ -503,7 +503,7 @@ public partial class App : Application
       },
       {
         type: "code",
-        code: `// net10.0 tests / shared ViewModel projects
+        code: `// net11.0 tests / shared ViewModel projects
 services.AddMvvmExpress();
 services.AddAuth<LoginViewModel>();`,
       },
@@ -932,7 +932,7 @@ await Navigator.ResetAsync<LoginViewModel>(); // after sign-out`,
     blocks: [
       {
         type: "p",
-        text: "Plugin.Wpf.MVVMExpress.Testing is net10.0. ViewModels in the template live in a shared net10.0 project so they can be tested without WPF. FakeNavigator is InMemoryNavigator — assert Current, Stack, and CanGoBack. LeakProbe.Track returns a WeakReference; IsCollected takes that reference. Drop the strong reference before the assert. AppearAsync / DisappearAsync drive lifecycle without a page. ScopedNavigator covers page-scope push/pop GC.",
+        text: "Plugin.Wpf.MVVMExpress.Testing is net11.0. ViewModels in the template live in a shared net11.0 project so they can be tested without WPF. FakeNavigator is InMemoryNavigator — assert Current, Stack, and CanGoBack. LeakProbe.Track returns a WeakReference; IsCollected takes that reference. Drop the strong reference before the assert. AppearAsync / DisappearAsync drive lifecycle without a page. ScopedNavigator covers page-scope push/pop GC.",
       },
       {
         type: "code",

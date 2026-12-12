@@ -68,7 +68,7 @@ ShowBalance();
 
 A failed or cancelled prompt returns `AppLockAuthResult` and leaves the app locked. It does not throw. If the automatic resume prompt throws, `AuthenticationCompleted` still fires with a failed result so the cover stays up.
 
-Android API 23+. `USE_BIOMETRIC` is merged from the package. Enroll a fingerprint, face, or device PIN before you test. When `AllowDevicePin` is true, the system prompt includes the device credential. iOS needs `NSFaceIDUsageDescription` when biometrics are allowed. `AllowDevicePin` uses `LAPolicy.DeviceOwnerAuthentication`.
+Android API 24+. `USE_BIOMETRIC` is merged from the package. Enroll a fingerprint, face, or device PIN before you test. When `AllowDevicePin` is true, the system prompt includes the device credential. iOS needs `NSFaceIDUsageDescription` when biometrics are allowed. `AllowDevicePin` uses `LAPolicy.DeviceOwnerAuthentication`.
 
 `samples/Plugin.Maui.AppLock.Sample` is a small vault: enable the lock, change the grace period, lock now, and step up on "View balance".
 
@@ -94,7 +94,7 @@ var result = await Biometric.Current.AuthenticateAsync(
     new BiometricRequest { Reason = "Unlock payroll" });
 ```
 
-`GetAvailabilityAsync` returns `Available`, `NotEnrolled`, or `NotSupported`. Android uses AndroidX `BiometricPrompt` (API 23+). Declare `USE_BIOMETRIC` and `USE_FINGERPRINT` on the host. iOS uses `LAContext`. Face ID needs `NSFaceIDUsageDescription`. Touch ID and the device passcode do not.
+`GetAvailabilityAsync` returns `Available`, `NotEnrolled`, or `NotSupported`. Android uses AndroidX `BiometricPrompt` (API 24+). Declare `USE_BIOMETRIC` and `USE_FINGERPRINT` on the host. iOS uses `LAContext`. Face ID needs `NSFaceIDUsageDescription`. Touch ID and the device passcode do not.
 
 Use this package for a button. Use AppLock when the whole window has to disappear after background.
 

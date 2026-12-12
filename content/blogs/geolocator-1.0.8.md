@@ -15,7 +15,7 @@ This post is the walkthrough: a single fix, a tracking session, reverse geocodin
 
 ## What GeoLocator is
 
-GeoLocator is a location plugin for **.NET MAUI**. MIT licensed. It targets `net10.0`, `net10.0-android` (API 21+), and `net10.0-ios` (15+). On `net10.0` the location APIs throw `GeoLocatorException` with `FeatureNotSupported`, so shared projects can reference the package.
+GeoLocator is a location plugin for **.NET MAUI**. MIT licensed. It targets `net10.0`, `net10.0-android` (API 24+), and `net10.0-ios` (15+). On `net10.0` the location APIs throw `GeoLocatorException` with `FeatureNotSupported`, so shared projects can reference the package.
 
 It does one job: return a position, stream positions until you stop, and turn a coordinate into an address.
 

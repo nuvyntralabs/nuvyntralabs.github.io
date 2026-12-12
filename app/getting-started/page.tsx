@@ -103,8 +103,8 @@ export default function GettingStartedPage() {
           <p className="text-sm font-semibold text-foreground">Looking for a shared .NET helper?</p>
           <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
             Guard, DataMask, TimeKit, Identifiers, Result, and ObjectKit are hub libraries at 0.1.1.
-            They target <code className="code-inline">net8.0</code>, <code className="code-inline">net9.0</code>,
-            and <code className="code-inline">net10.0</code>. They are not on nuget.org yet, and they are not{" "}
+            They target <code className="code-inline">net8.0</code>, <code className="code-inline">net9.0</code>,{" "}
+            <code className="code-inline">net10.0</code>, and <code className="code-inline">net11.0</code>. They are not on nuget.org yet, and they are not{" "}
             <code className="code-inline">Plugin.Maui.*</code> packages. Filter the catalog by Shared libraries,
             or open{" "}
             <Link href="/packages/nuvyntralabs-net-guard/" className="text-link">

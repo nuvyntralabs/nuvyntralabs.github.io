@@ -14,7 +14,7 @@ export const nuvyn = {
   packageId: "NuvyntraLabs.Nuvyn.Cli",
   command: "nuvyn",
   language: "C#",
-  version: "1.2.0",
+  version: "1.2.1",
   license: "MIT",
   author: "Niladri Prasad Padhy",
   tags: [".NET MAUI", "CLI", "spec-driven", "agentic", "MVVMExpress", "UIKit"],

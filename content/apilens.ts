@@ -10,7 +10,7 @@ export const apiLens = {
   author: "Niladri Prasad Padhy",
   github: "https://github.com/nuvyntralabs/NuvyntraLabs.NET.ApiLens",
   hub: "https://github.com/nuvyntralabs/NETEssentials",
-  target: "net10.0",
+  target: "net11.0",
   dashboardPath: "/_apilens",
   subtitle: "Why an ASP.NET Core request was slow or failed",
   description:

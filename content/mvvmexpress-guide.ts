@@ -211,7 +211,7 @@ dotnet test MyApp.Tests`,
               ["IGreetingService", "Registered by AddMain()"],
               ["Login", "Replace-root back to MainPage after sign-in"],
               ["List + form", "One Snapshot-style list and one FormViewModel screen"],
-              ["MyApp.Tests", "net10.0 tests for the generated ViewModels"],
+              ["MyApp.Tests", "net11.0 tests for the generated ViewModels"],
             ],
           },
           {
@@ -562,7 +562,7 @@ await Products.LoadAsync(token => catalog.ListAsync(token), ct);
 // optional catalog path:
 // .UseMvvmExpress(o => o.UseShell().UseDialogs().UseAuth<LoginViewModel>());
 
-// net10.0 tests / shared ViewModel projects
+// net11.0 tests / shared ViewModel projects
 services.AddMvvmExpress();
 services.AddAuth<LoginViewModel>();`,
           },
@@ -1010,7 +1010,7 @@ items.ReplaceRange(next);`,
     slug: "platforms",
     title: "Platforms",
     description:
-      "net10.0 Core; Android, iOS, Mac Catalyst, and Windows as single-window hosts; threading, AOT, and security boundaries.",
+      "net10.0 and net11.0 Core; Android, iOS, Mac Catalyst, and Windows as single-window hosts; threading, AOT, and security boundaries.",
     sections: [
       {
         id: "tfms",
@@ -1020,10 +1020,11 @@ items.ReplaceRange(next);`,
             type: "table",
             headers: ["Package", "TFMs", "MAUI?"],
             rows: [
-              ["Core, Validation, Pagination, Testing, Reactive, Compatibility", "net10.0", "No"],
+              ["Core, Validation, Pagination, Reactive, Compatibility", "net10.0 and net11.0", "No"],
+              ["Testing", "net11.0", "No"],
               [
                 "Host, Navigation, Dialogs",
-                "net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+), net10.0-maccatalyst (15+), net10.0-windows10.0.19041.0 (Windows 10 17763+; packed when MSBuild runs on Windows)",
+                "net10.0 and net11.0, net10.0-android (API 21+) and net11.0-android (API 24+), net10.0-ios and net11.0-ios (iOS 15+), net10.0-maccatalyst and net11.0-maccatalyst (15+), net10.0-windows10.0.19041.0 and net11.0-windows10.0.19041.0 (Windows 10 17763+; packed when MSBuild runs on Windows)",
                 "Yes",
               ],
               ["SourceGenerators", "Roslyn analyzer / generator", "—"],
@@ -1086,7 +1087,7 @@ await executor.RunAsync(ct => catalog.ListAsync(ct), new OperationOptions
         blocks: [
           {
             type: "p",
-            text: "Plugin.Maui.MVVMExpress.Testing is net10.0 and depends on Core. Put ViewModels in a shared net10.0 project so they run without MAUI. FakeNavigator is InMemoryNavigator — assert Current, Stack, and CanGoBack. LeakProbe.Track returns a WeakReference; IsCollected takes that reference, not a Func. Drop the strong reference before the assert (the leak snippet uses the first-screen HomeViewModel). Also: FakeMainThread, FakeConnectivity, FakeMessageHub, AppearAsync / DisappearAsync, and ScopedNavigator for page-scope push/pop GC. Button + popped-page collection is a Core test scenario (weak CanExecuteChanged), not a LeakProbe Button API.",
+            text: "Plugin.Maui.MVVMExpress.Testing is net11.0 and depends on Core. Put ViewModels in a shared net11.0 project so they run without MAUI. FakeNavigator is InMemoryNavigator — assert Current, Stack, and CanGoBack. LeakProbe.Track returns a WeakReference; IsCollected takes that reference, not a Func. Drop the strong reference before the assert (the leak snippet uses the first-screen HomeViewModel). Also: FakeMainThread, FakeConnectivity, FakeMessageHub, AppearAsync / DisappearAsync, and ScopedNavigator for page-scope push/pop GC. Button + popped-page collection is a Core test scenario (weak CanExecuteChanged), not a LeakProbe Button API.",
           },
           {
             type: "code",

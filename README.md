@@ -25,11 +25,11 @@ Professional experience stays on
 | `/nuvexamq/docs/` | NuvexaMQ technical reference, admin panel, clients, samples, and benchmark |
 | `/packages/` | .NET MAUI NuGet catalog |
 | `/toolkits/` | Developer toolkits (Nuvyn spec CLI, MauiDev doctor, NuvLoc localization, Pulse session viewer) |
-| `/toolkits/nuvyn/` | Nuvyn 1.2.0 overview — spec-driven MAUI host; nuvyn adopt for existing apps |
+| `/toolkits/nuvyn/` | Nuvyn 1.2.1 overview — spec-driven MAUI host; nuvyn adopt for existing apps |
 | `/toolkits/nuvyn/docs/` | Nuvyn technical docs (SDD, agentic coding, implementation) |
 | `/toolkits/nuvyn/guide/` | Nuvyn user guide (install, init, adopt, update, slash workflow) |
-| `/toolkits/maui-dev/` | MauiDev 1.2.2 overview, command usage, sample results, and CI |
-| `/toolkits/nuvloc/` | NuvLoc 1.1.2 — agent-driven sibling .resx localization (BCP-47 languages, no vendor API key) |
+| `/toolkits/maui-dev/` | MauiDev 1.2.4 overview, command usage, sample results, and CI |
+| `/toolkits/nuvloc/` | NuvLoc 1.1.3 — agent-driven sibling .resx localization (BCP-47 languages, no vendor API key) |
 | `/toolkits/maui-pulse/` | Pulse 1.0.1 — UseMauiPulse() host sink and maui-pulse CLI |
 | `/packages/plugin-maui-mvvmexpress/docs/` | MAUI MVVMExpress documentation (expander topics + roadmap) |
 | `/packages/plugin-maui-mvvmexpress/docs/templates/` | MAUI MVVMExpress `dotnet new` project template |

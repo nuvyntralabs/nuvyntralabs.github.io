@@ -15,7 +15,7 @@ This post is the walkthrough: how to register the engine, write a `SyncableEntit
 
 ## What OfflineSync is
 
-OfflineSync is an offline-first sync engine for **.NET MAUI** on Android and iOS. MIT licensed. It targets `net10.0`, `net10.0-android` (API 21+), and `net10.0-ios` (15+). The local file is SQLite (`offlinesync.db3` under app data) unless you pass `DatabasePath` or `UseInMemoryStore`.
+OfflineSync is an offline-first sync engine for **.NET MAUI** on Android and iOS. MIT licensed. It targets `net10.0`, `net10.0-android` (API 24+), and `net10.0-ios` (15+). The local file is SQLite (`offlinesync.db3` under app data) unless you pass `DatabasePath` or `UseInMemoryStore`.
 
 It does one job: keep the write on the device, then ship the change log when the network is real.
 

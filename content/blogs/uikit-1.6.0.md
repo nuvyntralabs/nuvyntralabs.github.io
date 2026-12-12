@@ -15,7 +15,7 @@ This post is the walkthrough: what 1.6.0 paints, how to register it, a first scr
 
 ## What UIKit is
 
-UIKit is a Lumina-themed UI library for **.NET MAUI** on Android, iOS, Mac Catalyst, and Windows. MIT licensed. The font is Outfit (OFL). It targets `net10.0`, Android API 21+, iOS 15+, Mac Catalyst 15+, and Windows 10.0.17763+.
+UIKit is a Lumina-themed UI library for **.NET MAUI** on Android, iOS, Mac Catalyst, and Windows. MIT licensed. The font is Outfit (OFL). It targets `net10.0`, Android API 24+, iOS 15+, Mac Catalyst 15+, and Windows 10.0.17763+.
 
 It does one job: paint screens. MauiEssentials plugins stay in the [catalog](https://nuvyntralabs.github.io/packages/). This package does not take a `PackageReference` on `Plugin.Maui.*`.
 

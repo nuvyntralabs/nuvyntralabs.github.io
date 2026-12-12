@@ -218,7 +218,7 @@ const implementationSections: DocSection[] = [
     blocks: [
       {
         type: "p",
-        text: `\`${nuvyn.packageId}\` is a **global dotnet tool** (\`PackAsTool\`, command \`${nuvyn.command}\`) on **net10.0**. Version ${nuvyn.version}. MIT. The CLI is a **standalone product** — it must not \`ProjectReference\` MauiEssentials hub modules. Runtime dependencies are \`System.CommandLine\` and \`Spectre.Console\` only.`,
+        text: `\`${nuvyn.packageId}\` is a **global dotnet tool** (\`PackAsTool\`, command \`${nuvyn.command}\`) on **net11.0**. Version ${nuvyn.version}. MIT. The CLI is a **standalone product** — it must not \`ProjectReference\` MauiEssentials hub modules. Runtime dependencies are \`System.CommandLine\` and \`Spectre.Console\` only.`,
       },
       {
         type: "p",
@@ -365,7 +365,7 @@ builder.Services.AddTransient<MainPage>();`,
     blocks: [
       {
         type: "p",
-        text: "Publishing order on the Nuvyn repository: version alignment → NuGet key + unpublished version → unit tests → pack (`net10.0`, PackAsTool nupkg only) → nuget.org and GitHub Packages.",
+        text: "Publishing order on the Nuvyn repository: version alignment → NuGet key + unpublished version → unit tests → pack (`net11.0`, PackAsTool nupkg only) → nuget.org and GitHub Packages.",
       },
       {
         type: "ul",
@@ -396,7 +396,7 @@ const installSections: DocSection[] = [
         type: "table",
         headers: ["Requirement", "Why"],
         rows: [
-          [".NET 10 SDK", "The CLI is net10.0. Hosts target net10.0-android / ios / maccatalyst / windows10.0.19041.0"],
+          [".NET 10 and .NET 11 SDKs", "The CLI is net11.0. Hosts target net10.0 and net11.0 for android, ios, maccatalyst, and windows10.0.19041.0"],
           ["MAUI workload", "So you can build and run the host"],
           ["An AI coding agent", "Cursor, Copilot, Claude Code, Gemini CLI, Codex, Windsurf, or any other Spec Kit agent"],
           ["nuget.org access", "init adds the default Nuvyntra packages at the latest stable versions"],
@@ -531,7 +531,7 @@ nuvyn init HarborDesk --agent windsurf`,
         code: `cd HarborDesk
 dotnet restore
 dotnet build
-dotnet build HarborDesk/HarborDesk.csproj -f net10.0-android`,
+dotnet build HarborDesk/HarborDesk.csproj -f net11.0-android`,
       },
       {
         type: "p",

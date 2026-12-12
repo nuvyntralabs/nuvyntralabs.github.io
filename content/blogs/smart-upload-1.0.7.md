@@ -15,7 +15,7 @@ This post is the walkthrough: how to register the client, enqueue a file, which 
 
 ## What SmartUpload is
 
-SmartUpload is the chunked upload client for **.NET MAUI** on Android, iOS, Mac Catalyst, and Windows. MIT licensed. It targets `net10.0`, `net10.0-android` (API 21+), `net10.0-ios` and `net10.0-maccatalyst` (15+), and `net10.0-windows` (10.0.17763+). 1.0.7 adds the Mac Catalyst and Windows target frameworks for the shared implementation.
+SmartUpload is the chunked upload client for **.NET MAUI** on Android, iOS, Mac Catalyst, and Windows. MIT licensed. It targets `net10.0`, `net10.0-android` (API 24+), `net10.0-ios` and `net10.0-maccatalyst` (15+), and `net10.0-windows` (10.0.17763+). 1.0.7 adds the Mac Catalyst and Windows target frameworks for the shared implementation.
 
 It does one job: move a file in resumable chunks and remember how far the server got.
 

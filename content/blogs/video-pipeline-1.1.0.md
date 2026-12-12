@@ -15,7 +15,7 @@ This post is the walkthrough: how to register the defaults, run the builder, and
 
 ## What VideoPipeline is
 
-VideoPipeline is the video counterpart to MediaPipeline for **.NET MAUI** on Android, iOS, Mac Catalyst, and Windows. MIT licensed. It targets `net10.0`, `net10.0-android` (API 21+), `net10.0-ios`, `net10.0-maccatalyst`, and `net10.0-windows10.0.17763.0`.
+VideoPipeline is the video counterpart to MediaPipeline for **.NET MAUI** on Android, iOS, Mac Catalyst, and Windows. MIT licensed. It targets `net10.0`, `net10.0-android` (API 24+), `net10.0-ios`, `net10.0-maccatalyst`, and `net10.0-windows10.0.17763.0`.
 
 It does one job: pick a video, enforce the budget, thumbnail it, and optionally encrypt it.
 

@@ -173,7 +173,7 @@ dotnet test MyApp.Tests`,
         blocks: [
           {
             type: "p",
-            text: "Short name: wpf-mvvmexpress. Creates a WPF Frame host on net10.0-windows. There is no Shell.",
+            text: "Short name: wpf-mvvmexpress. Creates a WPF Frame host on net11.0-windows10.0.17763.0. There is no Shell.",
           },
           {
             type: "table",
@@ -183,7 +183,7 @@ dotnet test MyApp.Tests`,
               ["Login", "ResetAsync to Home after sign-in"],
               ["Home list + details", "SnapshotCollection and typed NavigateToAsync"],
               ["Form", "WpfFormViewModel screen"],
-              ["MyApp.Core + MyApp.Tests", "net10.0 ViewModels and tests"],
+              ["MyApp.Core + MyApp.Tests", "net11.0 ViewModels and tests"],
             ],
           },
           {
@@ -403,7 +403,7 @@ dotnet new wpf-mvvmexpress-page -n Catalog --namespace MyApp`,
     .UseDialogs()
     .UseAuth<LoginViewModel>());
 
-// net10.0 tests / shared ViewModel projects
+// net11.0 tests / shared ViewModel projects
 services.AddMvvmExpress();
 services.AddAuth<LoginViewModel>();`,
           },
@@ -539,7 +539,7 @@ builder.Services.AddModule<CatalogModule>();`,
             items: [
               "Do not add a PackageReference to Plugin.Maui.MVVMExpress.*.",
               "A ViewModel ports with a namespace swap from Plugin.Maui.MVVMExpress to Plugin.Wpf.MVVMExpress.",
-              "HttpForge Core is net10.0 — a WPF ViewModel can consume the same typed client.",
+              "HttpForge Core targets net10.0 and net11.0 — a WPF ViewModel can consume the same typed client.",
               "Usual WPF alternative for properties and commands only: CommunityToolkit.Mvvm.",
             ],
           },
@@ -561,8 +561,8 @@ builder.Services.AddModule<CatalogModule>();`,
             type: "table",
             headers: ["Package", "TFM"],
             rows: [
-              ["Core, Validation, Pagination, Testing", "net10.0"],
-              ["Host, Navigation, Dialogs", "net10.0-windows10.0.17763.0 + UseWPF"],
+              ["Core, Validation, Pagination, Testing", "net11.0"],
+              ["Host, Navigation, Dialogs", "net11.0-windows10.0.17763.0 + UseWPF"],
             ],
           },
           {
@@ -609,7 +609,7 @@ builder.Services.AddModule<CatalogModule>();`,
     slug: "testing",
     title: "Testing",
     description:
-      "FakeNavigator, LeakProbe, AppearAsync, and net10.0 tests without a WPF visual tree.",
+      "FakeNavigator, LeakProbe, AppearAsync, and net11.0 tests without a WPF visual tree.",
     sections: [wpfIntegrationSection("testing")],
   },
   {

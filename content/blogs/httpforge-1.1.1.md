@@ -15,7 +15,7 @@ This post is the walkthrough: the 1.1 request surface (unchanged in 1.1.1), how 
 
 ## What HttpForge is
 
-HttpForge is the REST contract for **.NET MAUI** on Android, iOS, Mac Catalyst, and Windows. It targets `net10.0`, `net10.0-android` (API 21+), `net10.0-ios` and `net10.0-maccatalyst` (15+), and `net10.0-windows10.0.19041.0`.
+HttpForge is the REST contract for **.NET MAUI** on Android, iOS, Mac Catalyst, and Windows. It targets `net10.0`, `net10.0-android` (API 24+), `net10.0-ios` and `net10.0-maccatalyst` (15+), and `net10.0-windows10.0.19041.0`.
 
 It does one job: turn the interface into a client. Resilience, cache, session refresh, and chunked upload stay on their own packages and chain onto the builder `AddHttpForgeClient` returns.
 

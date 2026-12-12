@@ -174,11 +174,11 @@ report.Memory.Pressure;`,
     blocks: [
       {
         type: "p",
-        text: "Version 1.0.8. Target frameworks: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+). Mac Catalyst and Windows are not primary targets. net10.0 without an OS TFM is for shared code and tests — native APIs typically throw FeatureNotSupported.",
+        text: "Version 1.0.8. Target frameworks keep .NET 10 and add .NET 11: net10.0 and net11.0, net10.0-android (API 21+) and net11.0-android (API 24+), net10.0-ios and net11.0-ios (iOS 15+). Mac Catalyst and Windows are not primary targets. net10.0 and net11.0 without an OS TFM are for shared code and tests — native APIs typically throw FeatureNotSupported.",
       },
       {
         type: "table",
-        headers: ["", "Android", "iOS", "net10.0"],
+        headers: ["", "Android", "iOS", "net10.0 / net11.0"],
         rows: [
           ["Named traces / report", "Yes", "Yes", "Yes (tests)"],
           ["Startup / page / navigation", "Yes", "Yes", "Listener APIs"],
@@ -222,7 +222,7 @@ dotnet tool install -g Plugin.Maui.Performance.Cli --source https://api.nuget.or
       },
       {
         type: "p",
-        text: "Package ID: Plugin.Maui.Performance. Current NuGet is 1.0.8. The CLI tool is optional — install it only when you want maui-perf aliases over raw maui profile flags. Both PackageIds publish from the same repo CI.",
+        text: "Package ID: Plugin.Maui.Performance. Current NuGet is 1.0.9. The CLI tool is optional — install it only when you want maui-perf aliases over raw maui profile flags. Both PackageIds publish from the same repo CI.",
       },
       {
         type: "link",
@@ -351,7 +351,7 @@ maui-perf --no-update-check startup -f android`,
         type: "table",
         headers: ["Option", "Meaning"],
         rows: [
-          ["-f android | ios", "Framework alias for net10.0-android / net10.0-ios."],
+          ["-f android | ios", "Framework alias for net11.0-android / net11.0-ios. The library also builds net10.0-android and net10.0-ios."],
           ["--duration 30s | 2m | 1h", "Parsed duration for screen / manual."],
           ["--speedscope", "Shortcut for --format speedscope (also nettrace, mibc)."],
           ["--no-stop-marker", "Do not pass StartupComplete stopping events."],

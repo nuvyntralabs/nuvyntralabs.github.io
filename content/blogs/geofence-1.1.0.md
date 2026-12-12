@@ -15,7 +15,7 @@ This post is the walkthrough: how to register the plugin, add a region, read a t
 
 ## What Geofence is
 
-Geofence is a circular-region monitor for **.NET MAUI** on Android and iOS. MIT licensed. It targets `net10.0`, `net10.0-android` (API 21+), and `net10.0-ios` (15+). Mac Catalyst and Windows are not primary targets.
+Geofence is a circular-region monitor for **.NET MAUI** on Android and iOS. MIT licensed. It targets `net10.0`, `net10.0-android` (API 24+), and `net10.0-ios` (15+). Mac Catalyst and Windows are not primary targets.
 
 It does one job: answer when the user enters, exits, or dwells in up to 20 named regions.
 

@@ -269,7 +269,7 @@ settings.ContentSerializer = new XmlContentSerializer();`,
     blocks: [
       {
         type: "p",
-        text: "Version 1.1.1. Target frameworks: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+), net10.0-maccatalyst (15+), and net10.0-windows10.0.19041.0 (Windows 10.0.17763+). CI packs the Windows TFM on windows-latest and merges it into the nupkg published from macOS. The 1.1.0 Refit-parity request surface is unchanged.",
+        text: "Version 1.1.1. Target frameworks keep .NET 10 and add .NET 11: net10.0 and net11.0, net10.0-android (API 21+) and net11.0-android (API 24+), net10.0-ios and net11.0-ios (iOS 15+), net10.0-maccatalyst and net11.0-maccatalyst (15+), and net10.0-windows10.0.19041.0 and net11.0-windows10.0.19041.0 (Windows 10.0.17763+). CI packs the Windows TFMs on windows-latest and merges them into the nupkg published from macOS. The 1.1.0 Refit-parity request surface is unchanged.",
       },
       {
         type: "link",
@@ -676,7 +676,7 @@ export const httpForgeComparisonSections: DocSection[] = [
           ["First-party stub testing package", "Plugin.Maui.HttpForge.Testing", "Refit.Testing"],
           ["Reflection fallback", "No (generated-only)", "Refit.Reflection"],
           ["Retry / cache / tokens / resume", "Compose sibling plugins", "Host-owned"],
-          ["Target matrix", "net10.0 + Android / iOS / Mac Catalyst / Windows", "Broader (.NET 8–11, WinUI, Blazor, Uno, .NET Framework)"],
+          ["Target matrix", "net10.0 and net11.0 + Android / iOS / Mac Catalyst / Windows", "Broader (.NET 8–11, WinUI, Blazor, Uno, .NET Framework)"],
         ],
       },
       {
@@ -735,7 +735,7 @@ export const httpForgeComparisonSections: DocSection[] = [
         type: "ul",
         items: [
           "You want a Refit-style typed REST client that matches the MauiEssentials catalog.",
-          "You need Android, iOS, Mac Catalyst, and Windows on net10.0.",
+          "You need Android, iOS, Mac Catalyst, and Windows on net10.0 or net11.0.",
           "You want IHttpClientBuilder composition with ApiResilience, ApiCache, SecureSession, or SmartUpload.",
           "You prefer compile-time failure (HFG001–HFG010) over a reflection fallback.",
         ],

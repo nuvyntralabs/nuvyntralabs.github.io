@@ -7,8 +7,8 @@ export const visualStudioMarketplaceSearch =
   "https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.MVVMExpres-Visual-Studio";
 
 export const mvvmExpressStatus = {
-  version: "1.3.0",
-  note: "Current NuGet is 1.3.0: Phases 8–10 on the 1.0 SemVer lock. One registration path, [NotifyDependsOn], analyzers, CommunityToolkit ViewModel interop, IModule / AddModule, modal stack, UseDeepLinks / UseSecureSessionAuth, SectionHostView, MvvmSearch, ILLink roots, and 1.0 contract tests. Plugin.Maui.MVVMExpress.Templates (dotnet new mvvmexpress / mvvmexpress-page). VS Code and Visual Studio Marketplace extensions pin the same 1.3.0 pack. SemVer lock remains 1.0.0 — UseAuth<TChallenge>(), UseNavigationPage + replace-root, SectionHostViewModel, SnapshotCollection. Supported: Android, iOS, Mac Catalyst, and Windows (single-window). Sibling adapters stay Android + iOS. Breaking change = major version.",
+  version: "1.3.1",
+  note: "Current NuGet is 1.3.1: Phases 8–10 on the 1.0 SemVer lock. One registration path, [NotifyDependsOn], analyzers, CommunityToolkit ViewModel interop, IModule / AddModule, modal stack, UseDeepLinks / UseSecureSessionAuth, SectionHostView, MvvmSearch, ILLink roots, and 1.0 contract tests. Plugin.Maui.MVVMExpress.Templates (dotnet new mvvmexpress / mvvmexpress-page). VS Code and Visual Studio Marketplace extensions pin the same 1.3.1 pack. SemVer lock remains 1.0.0 — UseAuth<TChallenge>(), UseNavigationPage + replace-root, SectionHostViewModel, SnapshotCollection. Supported: Android, iOS, Mac Catalyst, and Windows (single-window). Sibling adapters stay Android + iOS. Breaking change = major version.",
 } as const;
 
 export type DocBlock =
@@ -108,7 +108,7 @@ export const technicalSections: DocSection[] = [
       },
       {
         type: "p",
-        text: "Product name is MVVMExpress (MVVM + Express). Package prefix is Plugin.Maui.MVVMExpress. Core targets net10.0 and does not reference Microsoft.Maui.Controls. Manual INotifyPropertyChanged and hand-written commands are first-class; generators are an accelerator, not a requirement.",
+        text: "Product name is MVVMExpress (MVVM + Express). Package prefix is Plugin.Maui.MVVMExpress. Core targets net10.0 and net11.0 and does not reference Microsoft.Maui.Controls. Manual INotifyPropertyChanged and hand-written commands are first-class; generators are an accelerator, not a requirement.",
       },
     ],
   },
@@ -189,7 +189,7 @@ export const technicalSections: DocSection[] = [
 
 Plugin.Maui.MVVMExpress.SourceGenerators     [Notify], [NotifyDependsOn], register, routes, analyzers
 Plugin.Maui.MVVMExpress.Compatibility.CommunityToolkit
-Plugin.Maui.MVVMExpress.Testing              net10.0 fakes
+Plugin.Maui.MVVMExpress.Testing              net11.0 fakes
 Plugin.Maui.MVVMExpress.Templates            dotnet new mvvmexpress`,
       },
       {
@@ -467,7 +467,7 @@ dotnet test MyApp.Tests`,
       },
       {
         type: "p",
-        text: "The template is a NavigationPage host that starts on MainPage / MainPageViewModel ([Notify] + IncrementCommand), with IGreetingService registered by AddMain(), plus login → replace-root, one list, one form, and a net10.0 test project. Demo sign-in: demo@mvvmexpress.dev / secret. Production tokens: Plugin.Maui.SecureSession.",
+        text: "The template is a NavigationPage host that starts on MainPage / MainPageViewModel ([Notify] + IncrementCommand), with IGreetingService registered by AddMain(), plus login → replace-root, one list, one form, and a net11.0 test project. Demo sign-in: demo@mvvmexpress.dev / secret. Production tokens: Plugin.Maui.SecureSession.",
       },
       {
         type: "code",
@@ -570,7 +570,7 @@ public static class MauiProgram
       },
       {
         type: "code",
-        code: `// net10.0 tests / shared ViewModel projects
+        code: `// net11.0 tests / shared ViewModel projects
 services.AddMvvmExpress();
 services.AddAuth<LoginViewModel>();`,
       },
@@ -1081,7 +1081,7 @@ if (cached is not null && !probe.IsOnline)
     blocks: [
       {
         type: "p",
-        text: "Plugin.Maui.MVVMExpress.Testing is net10.0. ViewModels in the sample host live in a shared net10.0 project so they can be tested without MAUI. FakeNavigator is InMemoryNavigator — assert Current, Stack, and CanGoBack. LeakProbe.Track returns a WeakReference; IsCollected takes that reference, not a Func. Drop the strong reference before the assert (the leak snippet uses the first-screen HomeViewModel). AppearAsync / DisappearAsync drive lifecycle without a page. Button + popped-page collection is a Core test scenario (weak CanExecuteChanged), not a LeakProbe Button API. ScopedNavigator covers page-scope push/pop GC.",
+        text: "Plugin.Maui.MVVMExpress.Testing is net11.0. ViewModels in the sample host live in a shared net11.0 project so they can be tested without MAUI. FakeNavigator is InMemoryNavigator — assert Current, Stack, and CanGoBack. LeakProbe.Track returns a WeakReference; IsCollected takes that reference, not a Func. Drop the strong reference before the assert (the leak snippet uses the first-screen HomeViewModel). AppearAsync / DisappearAsync drive lifecycle without a page. Button + popped-page collection is a Core test scenario (weak CanExecuteChanged), not a LeakProbe Button API. ScopedNavigator covers page-scope push/pop GC.",
       },
       {
         type: "code",

@@ -175,7 +175,7 @@ export const localStoreTechnicalSections: DocSection[] = [
         rows: [
           ["SQLite", "sqlite-net-base, SQLitePCLRaw.bundle_e_sqlite3"],
           ["SQLCipher", "same mapping + SQLitePCLRaw.bundle_e_sqlcipher (do not also reference sqlite-net-sqlcipher)"],
-          ["NuvexaDB", "Nuventra.NuvexaDB 1.0.7"],
+          ["NuvexaDB", "Nuventra.NuvexaDB 1.0.8"],
           ["LiteDB", "LiteDB"],
           ["Realm", "Realm"],
           ["DuckDB", "DuckDB.NET.Data.Full (desktop natives)"],
@@ -321,7 +321,7 @@ var adults = await dao.FindAdultsAsync(21);`,
     blocks: [
       {
         type: "p",
-        text: "Version 1.1.0. Library and sample share the OS TFMs: net10.0-android, net10.0-ios, net10.0-maccatalyst, plus net10.0-windows10.0.19041.0 when built on Windows. The library also packs net10.0 for tests and shared hosts.",
+        text: "Version 1.1.0. Library and sample keep the .NET 10 OS TFMs and add the matching .NET 11 TFMs: net10.0-android and net11.0-android, net10.0-ios and net11.0-ios, net10.0-maccatalyst and net11.0-maccatalyst, plus net10.0-windows10.0.19041.0 and net11.0-windows10.0.19041.0 when built on Windows. The library also packs net10.0 and net11.0 for tests and shared hosts.",
       },
       {
         type: "link",
@@ -752,7 +752,7 @@ export const localStoreComparisonSections: DocSection[] = [
           "You want Room-style local CRUD on MAUI without writing SQL or NQL on the shared path.",
           "The host must pick SQLite, NuvexaDB, Realm, LiteDB, SQLCipher, or another shipped engine.",
           "You may later copy collections with AutoMigrate + Map<T>, or run QueryAsync / a generated DAO.",
-          "You need Android, iOS, Mac Catalyst, and Windows on net10.0.",
+          "You need Android, iOS, Mac Catalyst, and Windows on net10.0 or net11.0.",
           "You accept that some engines fall back to JSON files on mobile, and that QueryLanguage is None there.",
         ],
       },

@@ -4,7 +4,7 @@ export const uiKit = {
   name: "UIKit(MAUI)",
   title: "NuvyntraLabs.UIKit",
   packageId: "NuvyntraLabs.UIKit",
-  version: "1.6.0",
+  version: "1.6.1",
   license: "MIT",
   github: "https://github.com/nuvyntralabs/NuvyntraLabs.UIKit",
   nuget: "https://www.nuget.org/packages/NuvyntraLabs.UIKit",
@@ -39,7 +39,7 @@ export const uiKit = {
     "1.5.1 theming: NVTheme.Current.SetTypeScale(0.8–2) and SetFlowDirection. RTL flips start padding, carousel swipe, and chevrons. Contrast picks OnAccent / On(fill) when white fails 4.5:1.",
     "OverlayHost.TryHandleKey(Escape) and NVCommandPalette.TryHandleShortcut(Ctrl/Cmd+K). Blocking paywall ignores Escape.",
     "1.4 deepens lists (selection, groups, swipe), grids (filter, sort, frozen columns, paging), charts, calendar, and media.",
-    "Targets net10.0, Android API 21+, iOS 15+, Mac Catalyst 15+, and Windows 10.0.17763+ (packed on Windows).",
+    "Targets net10.0 and net11.0, Android API 21 on net10 and API 24 on net11, iOS 15+, Mac Catalyst 15+, and Windows 10.0.17763+ (packed on Windows).",
     "MIT. Font is Outfit (OFL). Look is original Lumina — not a Syncfusion or Telerik theme.",
   ],
 } as const;
@@ -157,8 +157,8 @@ export const uiKitComposeWith = [
 ] as const;
 
 export const uiKitPlatforms = [
-  { name: "net10.0", note: "Shared library TFM" },
-  { name: "Android", note: "API 21+" },
+  { name: "net10.0 and net11.0", note: "Shared library TFMs" },
+  { name: "Android", note: "API 21+ on net10, API 24+ on net11" },
   { name: "iOS", note: "15+" },
   { name: "Mac Catalyst", note: "15+" },
   { name: "Windows", note: "10.0.17763+ (TFM 10.0.19041.0; packed on Windows)" },

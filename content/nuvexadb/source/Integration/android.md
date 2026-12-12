@@ -4,7 +4,7 @@ Same Kotlin API as the desktop JVM SDK, packaged as an AAR with `libnuvexa.so` f
 
 ## 1. Download
 
-From [NuvexaDB v1.0.7](https://github.com/nuvyntralabs/NuvexaDB/releases/tag/v1.0.7):
+From [NuvexaDB v1.0.8](https://github.com/nuvyntralabs/NuvexaDB/releases/tag/v1.0.8):
 
 | Release asset | What you use |
 | --- | --- |

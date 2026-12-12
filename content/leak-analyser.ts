@@ -205,7 +205,7 @@ TearDown.SetSuppress(nav, true);`,
     blocks: [
       {
         type: "p",
-        text: "Version 1.0.1. Target frameworks: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+), net10.0-maccatalyst (15+), net10.0-windows (10.0.17763+; the Windows TFM is included when the package is packed on Windows).",
+        text: "Version 1.0.1. Target frameworks keep .NET 10 and add .NET 11: net10.0 and net11.0, net10.0-android (API 21+) and net11.0-android (API 24+), net10.0-ios and net11.0-ios (iOS 15+), net10.0-maccatalyst and net11.0-maccatalyst (15+), and net10.0-windows and net11.0-windows (10.0.17763+; the Windows TFMs are included when the package is packed on Windows).",
       },
       {
         type: "link",
@@ -439,7 +439,7 @@ export const leakAnalyserComparisonSections: DocSection[] = [
         rows: [
           ["WeakRef + forced GC on unload", "Yes", "Yes", "No"],
           ["Handler disconnect / compartmentalize", "Yes", "Yes", "No"],
-          ["Android + Windows TFMs", "Yes", "Shared net10.0 only", "—"],
+          ["Android + Windows TFMs", "Yes", "Shared net10.0 and net11.0 only", "—"],
           ["GC knobs on options", "Yes", "Custom monitor", "—"],
           ["Host ILogger after Build()", "Yes", "Temp service provider", "—"],
           ["Retain-path diagnosis", "No", "No", "Yes"],
@@ -481,7 +481,7 @@ export const leakAnalyserComparisonSections: DocSection[] = [
       {
         type: "ul",
         items: [
-          "You need Android and Windows TFMs, not only a shared net10.0 assembly.",
+          "You need Android and Windows TFMs, not only a shared net10.0 or net11.0 assembly.",
           "You want GC knobs (MaxCollections, MillisecondsBetweenCollections) on UseLeakAnalyser options.",
           "You want the host ILogger after Build(), not a temporary service provider.",
           "You already ship Diagnostics or Observability and only need an OnLeaked callback — no extra package reference from this plugin.",

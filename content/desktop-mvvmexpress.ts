@@ -73,7 +73,7 @@ const avalonia: DesktopMvvmPlatform = {
   description:
     "A modular MVVM framework for Avalonia on .NET 10: observable models, async commands, bindable AsyncState, lifecycle-aware cancellation, typed Frame navigation, dialogs, overlay toast, validation, pagination, forms, and a testing package. 1.0.0 is the first stable Avalonia family — independent of Plugin.Maui.MVVMExpress and Plugin.Wpf.MVVMExpress, with the same Core contract and no Shell host.",
   abstract:
-    "Avalonia MVVMExpress is the application shell for production Avalonia apps on Windows, macOS, and Linux. CommunityToolkit.Mvvm covers properties and commands, and ReactiveUI covers observable pipelines. A desktop app often needs both plus bindable async state, lifecycle-aware cancellation, and typed Frame navigation — without taking overlapping frameworks. Core targets net10.0 and does not reference Avalonia or MAUI. Host / Navigation / Dialogs also target net10.0. Current NuGet is 1.0.1. Scaffold with Plugin.Avalonia.MVVMExpress.Templates (dotnet new avalonia-mvvmexpress / avalonia-mvvmexpress-page), or install the Avalonia MVVMExpress listings on the Visual Studio Code and Visual Studio Marketplaces. This is not Plugin.Maui.MVVMExpress or Plugin.Wpf.MVVMExpress: there is no PackageReference between the families. UseAvaloniaMvvmExpress registers AvaloniaDispatcherMainThread and AvaloniaWindowContext. UseFrameNavigation maps ViewModels onto Plugin.Avalonia.MVVMExpress.Controls.Frame named NavigationHost. UseAuth<TChallenge>() wraps GuardedNavigator. Toasts draw on an overlay — never Window.Content. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth are out of 1.0.",
+    "Avalonia MVVMExpress is the application shell for production Avalonia apps on Windows, macOS, and Linux. CommunityToolkit.Mvvm covers properties and commands, and ReactiveUI covers observable pipelines. A desktop app often needs both plus bindable async state, lifecycle-aware cancellation, and typed Frame navigation — without taking overlapping frameworks. Core targets net11.0 and does not reference Avalonia or MAUI. Host / Navigation / Dialogs also target net11.0. Current NuGet is 1.0.2. Scaffold with Plugin.Avalonia.MVVMExpress.Templates (dotnet new avalonia-mvvmexpress / avalonia-mvvmexpress-page), or install the Avalonia MVVMExpress listings on the Visual Studio Code and Visual Studio Marketplaces. This is not Plugin.Maui.MVVMExpress or Plugin.Wpf.MVVMExpress: there is no PackageReference between the families. UseAvaloniaMvvmExpress registers AvaloniaDispatcherMainThread and AvaloniaWindowContext. UseFrameNavigation maps ViewModels onto Plugin.Avalonia.MVVMExpress.Controls.Frame named NavigationHost. UseAuth<TChallenge>() wraps GuardedNavigator. Toasts draw on an overlay — never Window.Content. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth are out of 1.0.",
   capabilities: [
     "ObservableModel, ViewModel lifecycle, and ViewModelCancellationToken cancelled on dispose.",
     "Sync and async commands with UI-thread marshal, weak CanExecuteChanged, no-throw ICommand.Execute, timeout, retry, debounce, and throttle.",
@@ -109,7 +109,7 @@ const avalonia: DesktopMvvmPlatform = {
   appTemplate: "avalonia-mvvmexpress",
   pageTemplate: "avalonia-mvvmexpress-page",
   vscodeItem: "nuvyntralabs.avalonia-mvvmexpress",
-  version: "1.0.1",
+  version: "1.0.2",
   vscodeSearch: "https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.avalonia-mvvmexpress",
   vsSearch:
     "https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.AvaloniaMVVMExpress",
@@ -121,7 +121,7 @@ const avalonia: DesktopMvvmPlatform = {
   dialogSurface: "owned Window",
   toastSurface: "overlay toast",
   toastSetup: "Do not replace Window.Content with a toast host.",
-  hostTfms: "net10.0",
+  hostTfms: "net11.0",
   hostPurpose: "UseAvaloniaMvvmExpress, AvaloniaDispatcherMainThread, AvaloniaWindowContext, Loaded/Unloaded lifecycle, SectionHostView, MvvmSearch, AvaloniaFormViewModel",
   uiKit: "Avalonia",
   os: "Windows, macOS, and Linux",
@@ -182,7 +182,7 @@ const uno: DesktopMvvmPlatform = {
   description:
     "A modular MVVM framework for Uno Platform on .NET 10: observable models, async commands, bindable AsyncState, lifecycle-aware cancellation, typed Frame navigation, ContentDialog, overlay toast, validation, pagination, forms, and a testing package. 1.0.0 is the first stable Uno family — independent of Plugin.Maui.MVVMExpress and Plugin.Wpf.MVVMExpress, with the same Core contract and no Shell host.",
   abstract:
-    "Uno Platform MVVMExpress is the application shell for production Uno apps. CommunityToolkit.Mvvm covers properties and commands, Prism covers regions, and ReactiveUI covers observable pipelines. An Uno app often needs all three plus bindable async state, lifecycle-aware cancellation, and typed Frame navigation — without taking three overlapping frameworks. Core targets net10.0 and does not reference Uno or MAUI. Host / Navigation / Dialogs target net10.0 and net10.0-desktop. Current NuGet is 1.0.1. Scaffold with Plugin.Uno.MVVMExpress.Templates (dotnet new uno-mvvmexpress / uno-mvvmexpress-page), or install the Uno MVVMExpress listings on the Visual Studio Code and Visual Studio Marketplaces. This is not Plugin.Maui.MVVMExpress or Plugin.Wpf.MVVMExpress: there is no PackageReference between the families. UseUnoMvvmExpress registers UnoDispatcherMainThread and UnoWindowContext. UseFrameNavigation maps ViewModels onto a Frame named NavigationHost. UseAuth<TChallenge>() wraps GuardedNavigator. Dialogs use ContentDialog. Toasts draw on an overlay — never Window.Content. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth are out of 1.0.",
+    "Uno Platform MVVMExpress is the application shell for production Uno apps. CommunityToolkit.Mvvm covers properties and commands, Prism covers regions, and ReactiveUI covers observable pipelines. An Uno app often needs all three plus bindable async state, lifecycle-aware cancellation, and typed Frame navigation — without taking three overlapping frameworks. Core targets net10.0 and net11.0 and does not reference Uno or MAUI. Host / Navigation / Dialogs target net10.0 and net11.0, plus net10.0-desktop and net11.0-desktop. Current NuGet is 1.0.2. Scaffold with Plugin.Uno.MVVMExpress.Templates (dotnet new uno-mvvmexpress / uno-mvvmexpress-page), or install the Uno MVVMExpress listings on the Visual Studio Code and Visual Studio Marketplaces. This is not Plugin.Maui.MVVMExpress or Plugin.Wpf.MVVMExpress: there is no PackageReference between the families. UseUnoMvvmExpress registers UnoDispatcherMainThread and UnoWindowContext. UseFrameNavigation maps ViewModels onto a Frame named NavigationHost. UseAuth<TChallenge>() wraps GuardedNavigator. Dialogs use ContentDialog. Toasts draw on an overlay — never Window.Content. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth are out of 1.0.",
   capabilities: [
     "ObservableModel, ViewModel lifecycle, and ViewModelCancellationToken cancelled on dispose.",
     "Sync and async commands with UI-thread marshal, weak CanExecuteChanged, no-throw ICommand.Execute, timeout, retry, debounce, and throttle.",
@@ -218,7 +218,7 @@ const uno: DesktopMvvmPlatform = {
   appTemplate: "uno-mvvmexpress",
   pageTemplate: "uno-mvvmexpress-page",
   vscodeItem: "nuvyntralabs.plugin-uno-mvvmexpress",
-  version: "1.0.1",
+  version: "1.0.2",
   vscodeSearch: "https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.plugin-uno-mvvmexpress",
   vsSearch:
     "https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.UnoMVVMExpress",
@@ -230,7 +230,7 @@ const uno: DesktopMvvmPlatform = {
   dialogSurface: "ContentDialog",
   toastSurface: "overlay toast",
   toastSetup: "Do not replace Window.Content with a toast host.",
-  hostTfms: "net10.0; net10.0-desktop",
+  hostTfms: "net10.0; net11.0; net10.0-desktop; net11.0-desktop",
   hostPurpose: "UseUnoMvvmExpress, UnoDispatcherMainThread, UnoWindowContext, Loaded/Unloaded lifecycle, SectionHostView, MvvmSearch, UnoFormViewModel",
   uiKit: "Uno Platform",
   os: "Windows and Uno desktop hosts",
@@ -288,7 +288,7 @@ const winui: DesktopMvvmPlatform = {
   description:
     "A modular MVVM framework for native WinUI 3 on .NET 10: observable models, async commands, bindable AsyncState, lifecycle-aware cancellation, typed Frame navigation, ContentDialog, overlay toast, validation, pagination, forms, and a testing package. 1.0.0 is the first stable WinUI family — independent of Plugin.Maui.MVVMExpress and Plugin.Wpf.MVVMExpress, with the same Core contract and no Shell host.",
   abstract:
-    "WinUI 3 MVVMExpress is the application shell for production native WinUI apps on Windows. CommunityToolkit.Mvvm covers properties and commands, Prism covers regions, and ReactiveUI covers observable pipelines. A desktop app often needs all three plus bindable async state, lifecycle-aware cancellation, and typed Frame navigation — without taking three overlapping frameworks. Core targets net10.0 and does not reference WinUI or MAUI. Host / Navigation / Dialogs target net10.0-windows10.0.19041.0. Current NuGet is 1.0.1. Scaffold with Plugin.WinUI.MVVMExpress.Templates (dotnet new winui-mvvmexpress / winui-mvvmexpress-page), or install the WinUI 3 MVVMExpress listings on the Visual Studio Code and Visual Studio Marketplaces. This is not Plugin.Maui.MVVMExpress or Plugin.Wpf.MVVMExpress: there is no PackageReference between the families. UseWinUIMvvmExpress registers DispatcherQueueMainThread and WinUIWindowContext. UseFrameNavigation maps ViewModels onto a Frame named NavigationHost. UseAuth<TChallenge>() wraps GuardedNavigator. Dialogs use ContentDialog. Toasts draw on an overlay — never Window.Content. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth are out of 1.0.",
+    "WinUI 3 MVVMExpress is the application shell for production native WinUI apps on Windows. CommunityToolkit.Mvvm covers properties and commands, Prism covers regions, and ReactiveUI covers observable pipelines. A desktop app often needs all three plus bindable async state, lifecycle-aware cancellation, and typed Frame navigation — without taking three overlapping frameworks. Core targets net11.0 and does not reference WinUI or MAUI. Host / Navigation / Dialogs target net11.0-windows10.0.19041.0. Current NuGet is 1.0.2. Scaffold with Plugin.WinUI.MVVMExpress.Templates (dotnet new winui-mvvmexpress / winui-mvvmexpress-page), or install the WinUI 3 MVVMExpress listings on the Visual Studio Code and Visual Studio Marketplaces. This is not Plugin.Maui.MVVMExpress or Plugin.Wpf.MVVMExpress: there is no PackageReference between the families. UseWinUIMvvmExpress registers DispatcherQueueMainThread and WinUIWindowContext. UseFrameNavigation maps ViewModels onto a Frame named NavigationHost. UseAuth<TChallenge>() wraps GuardedNavigator. Dialogs use ContentDialog. Toasts draw on an overlay — never Window.Content. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth are out of 1.0.",
   capabilities: [
     "ObservableModel, ViewModel lifecycle, and ViewModelCancellationToken cancelled on dispose.",
     "Sync and async commands with UI-thread marshal, weak CanExecuteChanged, no-throw ICommand.Execute, timeout, retry, debounce, and throttle.",
@@ -324,7 +324,7 @@ const winui: DesktopMvvmPlatform = {
   appTemplate: "winui-mvvmexpress",
   pageTemplate: "winui-mvvmexpress-page",
   vscodeItem: "nuvyntralabs.winui-mvvmexpress",
-  version: "1.0.1",
+  version: "1.0.2",
   vscodeSearch: "https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.winui-mvvmexpress",
   vsSearch:
     "https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.WinUIMVVMExpress",
@@ -336,7 +336,7 @@ const winui: DesktopMvvmPlatform = {
   dialogSurface: "ContentDialog",
   toastSurface: "overlay toast",
   toastSetup: "Do not replace Window.Content with a toast host.",
-  hostTfms: "net10.0-windows10.0.19041.0",
+  hostTfms: "net11.0-windows10.0.19041.0",
   hostPurpose: "UseWinUIMvvmExpress, DispatcherQueueMainThread, WinUIWindowContext, Loaded/Unloaded lifecycle, SectionHostView, MvvmSearch, WinUIFormViewModel",
   uiKit: "WinUI 3",
   os: "Windows",
@@ -476,7 +476,7 @@ function buildComposeWith() {
     {
       name: "Plugin.Maui.HttpForge",
       slug: "plugin-maui-httpforge",
-      why: "Source-generated typed REST client. Core is net10.0 — a desktop ViewModel can consume the same client library.",
+      why: "Source-generated typed REST client. Core targets net10.0 and net11.0 — a desktop ViewModel can consume the same client library.",
     },
     {
       name: "CommunityToolkit.Mvvm",
@@ -497,7 +497,7 @@ function buildTechnicalSections(platform: DesktopMvvmPlatform): DocSection[] {
         {
           type: "callout",
           title: platform.version,
-          text: `Current packages are ${platform.version} (2026-09-10). Host / Navigation / Dialogs / Templates README files pack as real markdown so nuget.org renders them. 1.0.0 remains the first stable ${label} family. Public APIs match the Core contract documented in API-DESIGN.md: ObservableModel, ViewModel, commands, AsyncState, Outcome, INavigator, UseAuth<TChallenge>(), Frame navigation, dialogs, validation, pagination, templates, and Marketplace IDE wrappers. Host / Navigation / Dialogs target ${platform.hostTfms}. Core, Validation, Pagination, and Testing stay net10.0. This is not a type-forward of Plugin.Maui.MVVMExpress.* or Plugin.Wpf.MVVMExpress.* — namespaces start with ${prefix}. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth wait for a later release.`,
+          text: `Current packages are ${platform.version} (2026-09-10). Host / Navigation / Dialogs / Templates README files pack as real markdown so nuget.org renders them. 1.0.0 remains the first stable ${label} family. Public APIs match the Core contract documented in API-DESIGN.md: ObservableModel, ViewModel, commands, AsyncState, Outcome, INavigator, UseAuth<TChallenge>(), Frame navigation, dialogs, validation, pagination, templates, and Marketplace IDE wrappers. Host / Navigation / Dialogs target ${platform.hostTfms}. Core, Validation, Pagination, and Testing stay net11.0. This is not a type-forward of Plugin.Maui.MVVMExpress.* or Plugin.Wpf.MVVMExpress.* — namespaces start with ${prefix}. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth wait for a later release.`,
         },
         {
           type: "p",
@@ -810,7 +810,7 @@ dotnet test MyApp.Tests`,
         },
         {
           type: "p",
-          text: "The template is a Frame host that starts on LoginPage, then ResetAsync to HomeViewModel after sign-in, plus details, a form, and a net10.0 test project. Demo sign-in: demo@mvvmexpress.dev / secret. Register your own IAuthState for production tokens.",
+          text: "The template is a Frame host that starts on LoginPage, then ResetAsync to HomeViewModel after sign-in, plus details, a form, and a net11.0 test project. Demo sign-in: demo@mvvmexpress.dev / secret. Register your own IAuthState for production tokens.",
         },
         {
           type: "code",
@@ -883,7 +883,7 @@ ${platform.registerSnippet}`,
         },
         {
           type: "code",
-          code: `// net10.0 tests / shared ViewModel projects
+          code: `// net11.0 tests / shared ViewModel projects
 services.AddMvvmExpress();
 services.AddAuth<LoginViewModel>();`,
         },
@@ -1305,7 +1305,7 @@ await Navigator.ResetAsync<LoginViewModel>(); // after sign-out`,
       blocks: [
         {
           type: "p",
-          text: `${prefix}.Testing is net10.0. ViewModels in the template live in a shared net10.0 project so they can be tested without ${uiKit}. FakeNavigator is InMemoryNavigator — assert Current, Stack, and CanGoBack. LeakProbe.Track returns a WeakReference; IsCollected takes that reference. Drop the strong reference before the assert. AppearAsync / DisappearAsync drive lifecycle without a page. ScopedNavigator covers page-scope push/pop GC.`,
+          text: `${prefix}.Testing is net11.0. ViewModels in the template live in a shared net11.0 project so they can be tested without ${uiKit}. FakeNavigator is InMemoryNavigator — assert Current, Stack, and CanGoBack. LeakProbe.Track returns a WeakReference; IsCollected takes that reference. Drop the strong reference before the assert. AppearAsync / DisappearAsync drive lifecycle without a page. ScopedNavigator covers page-scope push/pop GC.`,
         },
         {
           type: "code",
@@ -1784,7 +1784,7 @@ dotnet new ${platform.pageTemplate} -n Catalog --namespace MyApp`,
     .UseDialogs()
     .UseAuth<LoginViewModel>());
 
-// net10.0 tests / shared ViewModel projects
+// net11.0 tests / shared ViewModel projects
 services.AddMvvmExpress();
 services.AddAuth<LoginViewModel>();`,
             },
@@ -1913,7 +1913,7 @@ builder.Services.AddModule<CatalogModule>();`,
               items: [
                 "Do not add a PackageReference to Plugin.Maui.MVVMExpress.* or Plugin.Wpf.MVVMExpress.*.",
                 `A ViewModel ports with a namespace swap from Plugin.Maui.MVVMExpress or Plugin.Wpf.MVVMExpress to ${prefix}.`,
-                "HttpForge Core is net10.0 — a desktop ViewModel can consume the same typed client.",
+                "HttpForge Core targets net10.0 and net11.0 — a desktop ViewModel can consume the same typed client.",
                 "Usual alternative for properties and commands only: CommunityToolkit.Mvvm.",
               ],
             },
@@ -1981,7 +1981,7 @@ builder.Services.AddModule<CatalogModule>();`,
     {
       slug: "testing",
       title: "Testing",
-      description: `FakeNavigator, LeakProbe, AppearAsync, and net10.0 tests without a ${label} visual tree.`,
+      description: `FakeNavigator, LeakProbe, AppearAsync, and net11.0 tests without a ${label} visual tree.`,
       sections: [how("testing")],
     },
     {
@@ -2108,7 +2108,7 @@ function buildComparisonSections(platform: DesktopMvvmPlatform): DocSection[] {
       blocks: [
         {
           type: "p",
-          text: `Memory. MVVMExpress Core targets net10.0 without ${platform.uiKit} and ships LeakProbe for subscription leaks (9.5/10). CommunityToolkit.Mvvm is the usual efficiency baseline — generators, no reflection (10/10). Prism carries container and region-tracking cost (7.5/10). ReactiveUI is efficient when IDisposable subscriptions are owned; unmanaged pipelines leak (6.5/10).`,
+          text: `Memory. MVVMExpress Core targets net11.0 without ${platform.uiKit} and ships LeakProbe for subscription leaks (9.5/10). CommunityToolkit.Mvvm is the usual efficiency baseline — generators, no reflection (10/10). Prism carries container and region-tracking cost (7.5/10). ReactiveUI is efficient when IDisposable subscriptions are owned; unmanaged pipelines leak (6.5/10).`,
         },
         {
           type: "p",

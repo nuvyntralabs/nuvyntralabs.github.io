@@ -65,7 +65,7 @@ export const toolkits: ToolkitDoc[] = [
     packageId: "NuvyntraLabs.Nuvyn.Cli",
     vscodeMarketplace: null,
     language: "C#",
-    version: "1.2.0",
+    version: "1.2.1",
     notice: {
       title: "1.2.0 — nuvyn adopt",
       text: "nuvyn adopt attaches the slash chain to an existing MAUI app. It writes .nuvyn/, skills, and adopt-report.md only. It does not change host architecture, UI kit, or HTTP. nuvyn check skips greenfield HostProof when mode is adopt. init / adopt / check still compose maui-dev doctor --path when MauiDev is on PATH (1.2.0+). They do not pass --no-update-check. On an interactive terminal nuvyn asks every 4 hours whether to update from nuget.org ([y/N], default no). Skip with --no-update-check or NUVYNTRA_NO_UPDATE_CHECK=1. Cache: ~/.nuvyntra/cli-updates.json, shared with maui-dev and maui-perf.",
@@ -178,7 +178,7 @@ nuvyn update --agent cursor`,
     install: `dotnet tool install -g NuvyntraLabs.Nuvyn.Cli --source https://api.nuget.org/v3/index.json
 nuvyn init ClinicApp --agent cursor`,
     installNote:
-      "NuvyntraLabs.Nuvyn.Cli is a global dotnet tool (net10.0). Do not run dotnet add package NuvyntraLabs.Nuvyn.Cli in an app. Publishing is pipeline-only on the Nuvyn repository.",
+      "NuvyntraLabs.Nuvyn.Cli is a global dotnet tool (net11.0). Do not run dotnet add package NuvyntraLabs.Nuvyn.Cli in an app. Publishing is pipeline-only on the Nuvyn repository.",
     examples: `nuvyn init HarborDesk --agent cursor
 nuvyn adopt --agent cursor
 nuvyn update
@@ -253,7 +253,7 @@ nuvyn --no-update-check version`,
     packageId: "Plugin.Maui.MauiDev.Cli",
     vscodeMarketplace: "https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.maui-dev",
     language: "C#",
-    version: "1.2.2",
+    version: "1.2.4",
     notice: {
       title: "1.2.2 — 4-hour nuget.org update check",
       text: "On an interactive terminal the CLI asks every 4 hours whether to update from nuget.org ([y/N], default no). Cache: ~/.nuvyntra/cli-updates.json. Skip with --no-update-check, NUVYNTRA_NO_UPDATE_CHECK=1, or any --ci / JSON / SARIF run. --no-update-check shipped in 1.2.2; 1.2.1 treats it as an unknown option. Nuvyn therefore calls maui-dev doctor --path without that flag. The CLI does not phone home.",
@@ -658,7 +658,7 @@ Recommendations
     install: `dotnet tool install -g Plugin.Maui.MauiDev.Cli --source https://api.nuget.org/v3/index.json
 maui-dev doctor`,
     installNote:
-      "Plugin.Maui.MauiDev.Cli is a global dotnet tool (net10.0). The command stays maui-dev. Do not run dotnet add package Plugin.Maui.MauiDev.Cli in an app. nuget.org reserved the ID MauiDev.Cli. Publishing is pipeline-only on the MauiDev repository.",
+      "Plugin.Maui.MauiDev.Cli is a global dotnet tool (net11.0). The command stays maui-dev. Do not run dotnet add package Plugin.Maui.MauiDev.Cli in an app. nuget.org reserved the ID MauiDev.Cli. Publishing is pipeline-only on the MauiDev repository.",
     examples: `maui-dev doctor --fix --dry-run
 maui-dev permissions --fix --dry-run
 maui-dev version --align --dry-run
@@ -787,7 +787,7 @@ maui-dev package --validate`,
     packageId: "NuvyntraLabs.NuvLoc.Cli",
     vscodeMarketplace: null,
     language: "C#",
-    version: "1.1.2",
+    version: "1.1.3",
     notice: {
       title: "1.1.2 — BCP-47 language codes",
       text: "languages and --lang must be BCP-47 cultures (es, pt-BR, zh-Hans). Casing does not matter — PT-br becomes pt-BR. Underscores (es_MX) and English source tags (en, en-US, en-GB) are rejected. A non-BCP-47 code does not create a localized .resx; the CLI exits 2 and prints the error and the reason. --lang that is not in i18n.json also exits 2. platform still accepts maui, wpf, winui, avalonia, and uno. Culture files are {stem}.{lang}.resx next to the English source. WinUI / Uno PRI .resw folders under Strings/{lang}/ stay out of scope. On an interactive terminal nuvloc asks every 4 hours whether to update from nuget.org ([y/N], default no). Cache: ~/.nuvyntra/cli-updates.json, shared with maui-dev, nuvyn, maui-perf, and maui-pulse. Skip with --no-update-check or NUVYNTRA_NO_UPDATE_CHECK=1. The CLI does not phone home. NuvLoc does not give a 100% guarantee on translated text — review every culture file with a native speaker before you ship.",
@@ -932,7 +932,7 @@ NuvLoc does not give a 100% guarantee on translated text. Agent wording can be i
 nuvloc version
 nuvloc init --configfile i18n.json --agent cursor`,
     installNote:
-      "NuvyntraLabs.NuvLoc.Cli is a global dotnet tool (net10.0, command nuvloc). Do not run dotnet add package NuvyntraLabs.NuvLoc.Cli in an app. Put i18n.json at the project root first — init does not create a host. Publishing is pipeline-only on the NuvLoc repository.",
+      "NuvyntraLabs.NuvLoc.Cli is a global dotnet tool (net11.0, command nuvloc). Do not run dotnet add package NuvyntraLabs.NuvLoc.Cli in an app. Put i18n.json at the project root first — init does not create a host. Publishing is pipeline-only on the NuvLoc repository.",
     examples: `nuvloc init --configfile i18n.json --agent cursor
 nuvloc update
 nuvloc agent add copilot
@@ -1024,7 +1024,7 @@ nuvloc --no-update-check version`,
     hostNuget: "https://www.nuget.org/packages/Plugin.Maui.Pulse",
     vscodeMarketplace: null,
     language: "C#",
-    version: "1.0.1",
+    version: "1.0.2",
     home: false,
     notice: {
       title: "1.0.1 — host symbols + version align",
@@ -1174,7 +1174,7 @@ dotnet add package Plugin.Maui.Pulse
 adb reverse tcp:7878 tcp:7878   # USB Android
 maui-pulse attach --package com.myapp.android --android --port 7878`,
     installNote:
-      "Plugin.Maui.Pulse.Cli is a global dotnet tool (net10.0). The command stays maui-pulse. Do not run dotnet add package Plugin.Maui.Pulse.Cli in an app. The host package is Plugin.Maui.Pulse — call builder.UseMauiPulse() and still register the plugins the product already uses. Publishing is pipeline-only on the MauiPulse repository.",
+      "Plugin.Maui.Pulse.Cli is a global dotnet tool (net11.0). The command stays maui-pulse. Do not run dotnet add package Plugin.Maui.Pulse.Cli in an app. The host package is Plugin.Maui.Pulse — call builder.UseMauiPulse() and still register the plugins the product already uses. Publishing is pipeline-only on the MauiPulse repository.",
     examples: `maui-pulse attach --package com.test.androidapp --android --port 7878 --no-update-check
 maui-pulse attach --package com.test.ios --ios --port 7878
 maui-pulse listen --package com.test.androidapp --android --stdin --once --format json

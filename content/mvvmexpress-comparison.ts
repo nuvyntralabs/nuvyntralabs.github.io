@@ -69,7 +69,7 @@ export const comparisonSections: DocSection[] = [
     blocks: [
       {
         type: "p",
-        text: "Memory. MVVMExpress Core targets net10.0 without MAUI and ships LeakProbe for subscription leaks (9.5/10). CommunityToolkit.Mvvm is the usual efficiency baseline — generators, no reflection (10/10). Prism.Maui carries container and page-tracking cost (7.5/10). ReactiveUI is efficient when IDisposable subscriptions are owned; unmanaged pipelines leak (6.5/10).",
+        text: "Memory. MVVMExpress Core targets net10.0 and net11.0 without MAUI and ships LeakProbe for subscription leaks (9.5/10). CommunityToolkit.Mvvm is the usual efficiency baseline — generators, no reflection (10/10). Prism.Maui carries container and page-tracking cost (7.5/10). ReactiveUI is efficient when IDisposable subscriptions are owned; unmanaged pipelines leak (6.5/10).",
       },
       {
         type: "p",

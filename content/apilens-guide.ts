@@ -41,7 +41,7 @@ const gettingStartedSections: DocSection[] = [
       {
         type: "callout",
         title: "Version 0.1.0",
-        text: "Hosts are MVC and minimal APIs. Target framework is net10.0. Redis, OpenTelemetry export, and an AI explain layer are later packages in the same repository. They are not part of this version.",
+        text: "Hosts are MVC and minimal APIs. Target framework is net11.0. Redis, OpenTelemetry export, and an AI explain layer are later packages in the same repository. They are not part of this version.",
       },
     ],
   },
@@ -60,7 +60,7 @@ const gettingStartedSections: DocSection[] = [
       {
         type: "callout",
         title: "Publish is pipeline-only",
-        text: "0.1.0 is on nuget.org. CI packs net10.0 and pushes nupkg and snupkg to nuget.org and GitHub Packages. Do not dotnet nuget push from a local clone.",
+        text: "0.1.0 is on nuget.org. CI packs net11.0 and pushes nupkg and snupkg to nuget.org and GitHub Packages. Do not dotnet nuget push from a local clone.",
       },
       {
         type: "link",
@@ -390,7 +390,7 @@ const limitSections: DocSection[] = [
     blocks: [
       {
         type: "p",
-        text: "Publishing is pipeline-only. Do not `dotnet nuget push` from a local clone. CI packs `net10.0`, produces nupkg and snupkg, and pushes to nuget.org (`NUGET_KEY_NET`) and GitHub Packages.",
+        text: "Publishing is pipeline-only. Do not `dotnet nuget push` from a local clone. CI packs `net11.0`, produces nupkg and snupkg, and pushes to nuget.org (`NUGET_KEY_NET`) and GitHub Packages.",
       },
       {
         type: "p",

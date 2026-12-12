@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | **Product** | NuvexaDB (`Nuventra.NuvexaDB`) |
-| **Version** | 1.0.7 |
+| **Version** | 1.0.8 |
 | **Author** | Niladri Prasad Padhy / Nuventra |
 | **License** | MIT |
 | **Repository** | https://github.com/nuvyntralabs/NuvexaDB |
@@ -431,7 +431,7 @@ A Kotlin host on Apple Silicon must not load the Intel dylib. That is why CI **d
 | `linux-x64` | Native ABI, `.deb` + `.rpm`, JVM / Python / Node / Go / C++ / Flutter / RN JS | Linux desktop / CI / servers. |
 | `linux-arm64` | Native ABI, `.deb` (`arm64`) + `.rpm` (`aarch64`) | Raspberry Pi / ARM servers. Built and tested on `ubuntu-24.04-arm`. |
 | `linux-bionic-arm64` | `NuvexaDB-Native-android-arm64` | Android JNI. Native AOT **cannot** target `android-arm64`. Bionic is the libc Android actually loads. NDK on `PATH`. |
-| `ios-arm64` + `iossimulator-arm64` | `NuvexaDB-Native-iOS` (`Nuvexa.xcframework`) | Stay on `net10.0` and set `PublishAotUsingRuntimePack`. Do not retarget to `net10.0-ios`. Device + simulator shared libs are packed with `xcodebuild -create-xcframework`. |
+| `ios-arm64` + `iossimulator-arm64` | `NuvexaDB-Native-iOS` (`Nuvexa.xcframework`) | Stay on `net11.0` and set `PublishAotUsingRuntimePack`. Do not retarget to `net11.0-ios`. Device + simulator shared libs are packed with `xcodebuild -create-xcframework`. |
 
 Desktop and server RIDs ship from native CI runners that can link and test that ABI. Mobile follows the ABI the OS can actually load.
 
@@ -457,7 +457,7 @@ Every shippable surface shares `<Version>` / `<PackageVersion>` in `Directory.Bu
 python3 .github/scripts/check-versions.py --repo-root . --write
 ```
 
-That copies the same number onto NuGet metadata, Java, Android (`versionName` + `versionCode` = major×10000 + minor×100 + patch; **1.0.7 → 10007**), Python, Node, React Native, Flutter, Go, C++, Swift, Data Studio installers, VS Code, Visual Studio, and the CLI PackAsTool. CI **fails** if any of those drift. Sample apps are not bumped.
+That copies the same number onto NuGet metadata, Java, Android (`versionName` + `versionCode` = major×10000 + minor×100 + patch; **1.0.8 → 10008**), Python, Node, React Native, Flutter, Go, C++, Swift, Data Studio installers, VS Code, Visual Studio, and the CLI PackAsTool. CI **fails** if any of those drift. Sample apps are not bumped.
 
 ### 7.5 Two download channels (intentional)
 
@@ -535,7 +535,7 @@ dotnet run --project src/Nuventra.NuvexaDB.Explorer/Nuventra.NuvexaDB.Explorer.c
 
 ## 9. Future roadmap
 
-Items below are **intentional 1.x follow-ons** or documented gaps. Do not treat them as shipped in 1.0.7.
+Items below are **intentional 1.x follow-ons** or documented gaps. Do not treat them as shipped in 1.0.8.
 
 ### 9.1 Future (not planned yet)
 

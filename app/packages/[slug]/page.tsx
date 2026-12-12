@@ -127,7 +127,8 @@ export default async function PackagePage({ params }: PageProps) {
           <p className="text-sm font-semibold text-foreground">0.1.1 is in source</p>
           <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
             This library is not on nuget.org yet. It targets <code className="code-inline">net8.0</code>,{" "}
-            <code className="code-inline">net9.0</code>, and <code className="code-inline">net10.0</code>.
+            <code className="code-inline">net9.0</code>, <code className="code-inline">net10.0</code>, and{" "}
+            <code className="code-inline">net11.0</code>.
             There is no <code className="code-inline">UseX</code> registration. Publishing is pipeline-only.
           </p>
         </aside>
