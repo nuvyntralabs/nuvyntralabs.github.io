@@ -30,7 +30,7 @@ Professional experience stays on
 | `/toolkits/nuvyn/guide/` | Nuvyn user guide (install, init, adopt, update, slash workflow) |
 | `/toolkits/maui-dev/` | MauiDev 1.2.4 overview, command usage, sample results, and CI |
 | `/toolkits/nuvloc/` | NuvLoc 1.1.3 — agent-driven sibling .resx localization (BCP-47 languages, no vendor API key) |
-| `/toolkits/maui-pulse/` | Pulse 1.0.1 — UseMauiPulse() host sink and maui-pulse CLI |
+| `/toolkits/maui-pulse/` | Pulse 1.0.2 — UseMauiPulse() host sink and maui-pulse CLI |
 | `/packages/plugin-maui-mvvmexpress/docs/` | MAUI MVVMExpress documentation (expander topics + roadmap) |
 | `/packages/plugin-maui-mvvmexpress/docs/templates/` | MAUI MVVMExpress `dotnet new` project template |
 | `/packages/plugin-maui-mvvmexpress/docs/ide-extensions/` | MAUI MVVMExpress Visual Studio Code and Visual Studio extensions |
@@ -72,7 +72,7 @@ Professional experience stays on
 | `/packages/plugin-maui-biometric/` | BiometricPlus overview |
 | `/packages/plugin-maui-screen-guard/` | ScreenGuard overview |
 | `/packages/plugin-maui-keep-awake/` | KeepAwake overview |
-| `/packages/nuvyntralabs-net-guard/` | Guard — null, empty, positive, and range checks (0.1.1, not published) |
+| `/packages/nuvyntralabs-net-guard/` | Guard — null, empty, positive, and range checks (0.1.2, not published) |
 | `/packages/nuvyntralabs-net-datamask/` | DataMask — mask a phone, PAN, card, or connection string before logging |
 | `/packages/nuvyntralabs-net-timekit/` | TimeKit — business days, quarter bounds, IANA zones |
 | `/packages/nuvyntralabs-net-identifiers/` | Identifiers — PAN, GSTIN, Aadhaar, IBAN |

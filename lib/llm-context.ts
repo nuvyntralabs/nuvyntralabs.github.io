@@ -176,7 +176,7 @@ MauiDev 1.2.4 is a global dotnet tool (Plugin.Maui.MauiDev.Cli, command maui-dev
 
 NuvLoc 1.1.3 is a global dotnet tool (NuvyntraLabs.NuvLoc.Cli, command nuvloc) for sibling .resx hosts (MAUI, WPF, WinUI, Avalonia, Uno). Commands: init, update, agent add, plan, status, check, version. There is no nuvloc translate CLI command — the coding agent translates via /nuvloc.status and /nuvloc.translate. Config is i18n.json (platform, source, languages). languages and --lang must be BCP-47 cultures; casing is canonicalized (PT-br → pt-BR). Underscores, English source tags, and --lang not in i18n.json exit 2. Tested popular codes: es, fr, de, it, nl, ja, ko, zh-Hans, pt-BR, ar, hi, ru. Other BCP-47 codes also work. WinUI / Uno PRI .resw folders are out of scope. No vendor API key. Completeness is not correctness — review with a native speaker before ship. Interactive 4-hour nuget.org update check ([y/N], default no). Skip with --no-update-check or NUVYNTRA_NO_UPDATE_CHECK=1. Do not add NuvyntraLabs.NuvLoc.Cli as a PackageReference. Docs: ${siteConfig.url}/toolkits/nuvloc/
 
-Pulse 1.0.1 is a live Plugin.Maui.* session viewer: Plugin.Maui.Pulse (UseMauiPulse() Debug sink) plus Plugin.Maui.Pulse.Cli (command maui-pulse). Commands: attach, listen, pull, queues, sync, incident, version. Every session command requires --package. listen / attach also require --android or --ios. Closed allow-list only — unknown sources (logcat, Firebase, Sentry, MAUI Connectivity) are dropped. Interactive 4-hour nuget.org update check ([y/N], default no). Skip with --no-update-check or NUVYNTRA_NO_UPDATE_CHECK=1. Do not add Plugin.Maui.Pulse.Cli as a PackageReference. It does not replace MauiDev, maui-perf, or Observability. Docs: ${siteConfig.url}/toolkits/maui-pulse/
+Pulse 1.0.2 is a live Plugin.Maui.* session viewer: Plugin.Maui.Pulse (UseMauiPulse() Debug sink) plus Plugin.Maui.Pulse.Cli (command maui-pulse). Commands: attach, listen, pull, queues, sync, incident, version. Every session command requires --package. listen / attach also require --android or --ios. Closed allow-list only — unknown sources (logcat, Firebase, Sentry, MAUI Connectivity) are dropped. Interactive 4-hour nuget.org update check ([y/N], default no). Skip with --no-update-check or NUVYNTRA_NO_UPDATE_CHECK=1. Do not add Plugin.Maui.Pulse.Cli as a PackageReference. It does not replace MauiDev, maui-perf, or Observability. Docs: ${siteConfig.url}/toolkits/maui-pulse/
 
 ## NuGet packages
 
@@ -198,7 +198,7 @@ MVVMExpress project template (dotnet new mvvmexpress): ${siteConfig.url}/package
 MVVMExpress IDE extensions: ${siteConfig.url}/packages/plugin-maui-mvvmexpress/docs/ide-extensions/
 MVVMExpress comparison: ${siteConfig.url}/packages/plugin-maui-mvvmexpress/comparison/
 MVVMExpress roadmap: ${siteConfig.url}/packages/plugin-maui-mvvmexpress/docs/roadmap/
-MVVMExpress current NuGet: 1.3.0 (Phases 8–10 on the 1.0 SemVer lock; library, templates, and IDE extensions aligned)
+MVVMExpress current NuGet: 1.3.1 (adds .NET 11 targets; Phases 8–10 shipped in 1.3.0; IDE extensions match 1.3.1)
 MVVMExpress templates GitHub Packages: https://github.com/nuvyntralabs/Plugin.Maui.MVVMExpress/pkgs/nuget/Plugin.Maui.MVVMExpress.Templates
 MVVMExpress templates nuget.org: https://www.nuget.org/packages/Plugin.Maui.MVVMExpress.Templates
 MVVMExpress VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.mvvmexpress
@@ -209,7 +209,7 @@ WPF MVVMExpress project template (dotnet new wpf-mvvmexpress): ${siteConfig.url}
 WPF MVVMExpress IDE extensions: ${siteConfig.url}/packages/plugin-wpf-mvvmexpress/docs/ide-extensions/
 WPF MVVMExpress comparison: ${siteConfig.url}/packages/plugin-wpf-mvvmexpress/comparison/
 WPF MVVMExpress roadmap: ${siteConfig.url}/packages/plugin-wpf-mvvmexpress/docs/roadmap/
-WPF MVVMExpress current NuGet: 1.0.0 (first stable WPF family; Frame navigation; independent of Plugin.Maui.MVVMExpress)
+WPF MVVMExpress current NuGet: 1.0.1 (net11.0; Frame navigation; independent of Plugin.Maui.MVVMExpress)
 WPF MVVMExpress templates nuget.org: https://www.nuget.org/packages/Plugin.Wpf.MVVMExpress.Templates
 WPF MVVMExpress VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.wpf-mvvmexpress
 WPF MVVMExpress Visual Studio Marketplace: https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.Wpf-MVVMExpres-Visual-Studio
@@ -219,7 +219,7 @@ Avalonia MVVMExpress getting started: ${siteConfig.url}/packages/plugin-avalonia
 Avalonia MVVMExpress project template (dotnet new avalonia-mvvmexpress): ${siteConfig.url}/packages/plugin-avalonia-mvvmexpress/docs/templates/
 Avalonia MVVMExpress IDE extensions: ${siteConfig.url}/packages/plugin-avalonia-mvvmexpress/docs/ide-extensions/
 Avalonia MVVMExpress comparison: ${siteConfig.url}/packages/plugin-avalonia-mvvmexpress/comparison/
-Avalonia MVVMExpress current NuGet: 1.0.1 (README markdown on nuget.org; 1.0.0 remains first stable Avalonia family; Frame host; independent of Plugin.Maui.MVVMExpress)
+Avalonia MVVMExpress current NuGet: 1.0.2 (net11.0; 1.0.0 remains first stable Avalonia family; Frame host; independent of Plugin.Maui.MVVMExpress)
 Avalonia MVVMExpress templates nuget.org: https://www.nuget.org/packages/Plugin.Avalonia.MVVMExpress.Templates
 Avalonia MVVMExpress VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.avalonia-mvvmexpress
 Avalonia MVVMExpress Visual Studio Marketplace: https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.AvaloniaMVVMExpress
@@ -228,7 +228,7 @@ Uno MVVMExpress getting started: ${siteConfig.url}/packages/plugin-uno-mvvmexpre
 Uno MVVMExpress project template (dotnet new uno-mvvmexpress): ${siteConfig.url}/packages/plugin-uno-mvvmexpress/docs/templates/
 Uno MVVMExpress IDE extensions: ${siteConfig.url}/packages/plugin-uno-mvvmexpress/docs/ide-extensions/
 Uno MVVMExpress comparison: ${siteConfig.url}/packages/plugin-uno-mvvmexpress/comparison/
-Uno MVVMExpress current NuGet: 1.0.1 (README markdown on nuget.org; 1.0.0 remains first stable Uno Platform family; Frame navigation; independent of Plugin.Maui.MVVMExpress)
+Uno MVVMExpress current NuGet: 1.0.2 (net10.0 and net11.0; 1.0.0 remains first stable Uno Platform family; Frame navigation; independent of Plugin.Maui.MVVMExpress)
 Uno MVVMExpress templates nuget.org: https://www.nuget.org/packages/Plugin.Uno.MVVMExpress.Templates
 Uno MVVMExpress VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.plugin-uno-mvvmexpress
 Uno MVVMExpress Visual Studio Marketplace: https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.UnoMVVMExpress
@@ -237,7 +237,7 @@ WinUI MVVMExpress getting started: ${siteConfig.url}/packages/plugin-winui-mvvme
 WinUI MVVMExpress project template (dotnet new winui-mvvmexpress): ${siteConfig.url}/packages/plugin-winui-mvvmexpress/docs/templates/
 WinUI MVVMExpress IDE extensions: ${siteConfig.url}/packages/plugin-winui-mvvmexpress/docs/ide-extensions/
 WinUI MVVMExpress comparison: ${siteConfig.url}/packages/plugin-winui-mvvmexpress/comparison/
-WinUI MVVMExpress current NuGet: 1.0.1 (README markdown on nuget.org; 1.0.0 remains first stable WinUI 3 family; Frame navigation; independent of Plugin.Maui.MVVMExpress)
+WinUI MVVMExpress current NuGet: 1.0.2 (net11.0; 1.0.0 remains first stable WinUI 3 family; Frame navigation; independent of Plugin.Maui.MVVMExpress)
 WinUI MVVMExpress templates nuget.org: https://www.nuget.org/packages/Plugin.WinUI.MVVMExpress.Templates
 WinUI MVVMExpress VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.winui-mvvmexpress
 WinUI MVVMExpress Visual Studio Marketplace: https://marketplace.visualstudio.com/items?itemName=nuvyntralabs.WinUIMVVMExpress
@@ -247,7 +247,7 @@ LeakAnalyser comparison: ${siteConfig.url}/packages/plugin-maui-leak-analyser/co
 Performance documentation: ${siteConfig.url}/packages/plugin-maui-performance/docs/
 Performance getting started: ${siteConfig.url}/packages/plugin-maui-performance/integration/
 Performance comparison: ${siteConfig.url}/packages/plugin-maui-performance/comparison/
-Performance current NuGet: 1.0.8 (MauiProfile + maui-perf; 4-hour nuget.org update check shared with maui-dev and nuvyn)
+Performance current NuGet: 1.0.9 (adds .NET 11; MauiProfile + maui-perf; 4-hour nuget.org update check shared with maui-dev and nuvyn)
 Performance CLI nuget.org: https://www.nuget.org/packages/Plugin.Maui.Performance.Cli
 Performance CLI GitHub Packages: https://github.com/nuvyntralabs/Plugin.Maui.Performance/pkgs/nuget/Plugin.Maui.Performance.Cli
 HttpForge documentation: ${siteConfig.url}/packages/plugin-maui-httpforge/docs/
@@ -256,8 +256,8 @@ HttpForge comparison: ${siteConfig.url}/packages/plugin-maui-httpforge/compariso
 LocalStore documentation: ${siteConfig.url}/packages/plugin-maui-local-store/docs/
 LocalStore getting started: ${siteConfig.url}/packages/plugin-maui-local-store/integration/
 LocalStore comparison: ${siteConfig.url}/packages/plugin-maui-local-store/comparison/
-LocalStore current NuGet: 1.1.0 (Room-style ILocalStore / IStoreCollection; AutoMigrate + Map<T>; QueryAsync / ExecuteAsync; source-generated [StoreDao]; host picks SQLite, NuvexaDB, Realm, LiteDB, DuckDB, SQLCipher, Firebird, LMDB, RocksDB, or LevelDB)
-HttpForge current NuGet: 1.1.1 (Testing, Newtonsoft.Json, and XML optional packages)
+LocalStore current NuGet: 1.1.1 (adds .NET 11; Room-style ILocalStore / IStoreCollection; AutoMigrate + Map<T>; QueryAsync / ExecuteAsync; source-generated [StoreDao]; host picks SQLite, NuvexaDB, Realm, LiteDB, DuckDB, SQLCipher, Firebird, LMDB, RocksDB, or LevelDB)
+HttpForge current NuGet: 1.1.2 (adds .NET 11; Testing, Newtonsoft.Json, and XML optional packages)
 HttpForge Testing: https://github.com/nuvyntralabs/Plugin.Maui.HttpForge/pkgs/nuget/Plugin.Maui.HttpForge.Testing
 HttpForge Newtonsoft.Json: https://github.com/nuvyntralabs/Plugin.Maui.HttpForge/pkgs/nuget/Plugin.Maui.HttpForge.NewtonsoftJson
 HttpForge XML: https://github.com/nuvyntralabs/Plugin.Maui.HttpForge/pkgs/nuget/Plugin.Maui.HttpForge.Xml

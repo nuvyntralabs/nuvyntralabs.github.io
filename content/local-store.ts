@@ -12,7 +12,7 @@ export const localStoreTechnicalDescription =
 
 export const localStoreIntegrationTitle = "Get started with LocalStore";
 export const localStoreIntegrationDescription =
-  "Install 1.1.0, register UseMauiLocalStore, define a POCO with a string Id, then insert / find / replace / delete / select. The same methods work on every engine. Opt into AutoMigrate, QueryAsync, or a generated DAO when you need them.";
+  "Install 1.1.1, register UseMauiLocalStore, define a POCO with a string Id, then insert / find / replace / delete / select. The same methods work on every engine. Opt into AutoMigrate, QueryAsync, or a generated DAO when you need them.";
 
 export const localStoreComparisonTitle = "LocalStore vs SQLite, NuvexaDB, Room, and sibling plugins";
 export const localStoreComparisonDescription =
@@ -321,7 +321,7 @@ var adults = await dao.FindAdultsAsync(21);`,
     blocks: [
       {
         type: "p",
-        text: "Version 1.1.0. Library and sample keep the .NET 10 OS TFMs and add the matching .NET 11 TFMs: net10.0-android and net11.0-android, net10.0-ios and net11.0-ios, net10.0-maccatalyst and net11.0-maccatalyst, plus net10.0-windows10.0.19041.0 and net11.0-windows10.0.19041.0 when built on Windows. The library also packs net10.0 and net11.0 for tests and shared hosts.",
+        text: "Version 1.1.1. Library and sample keep the .NET 10 OS TFMs and add the matching .NET 11 TFMs: net10.0-android and net11.0-android, net10.0-ios and net11.0-ios, net10.0-maccatalyst and net11.0-maccatalyst, plus net10.0-windows10.0.19041.0 and net11.0-windows10.0.19041.0 when built on Windows. The library also packs net10.0 and net11.0 for tests and shared hosts.",
       },
       {
         type: "link",
@@ -348,7 +348,7 @@ export const localStoreIntegrationSections: DocSection[] = [
       },
       {
         type: "p",
-        text: "Package ID: Plugin.Maui.LocalStore. Current package is 1.1.0 on nuget.org and GitHub Packages. Host registration is UseMauiLocalStore. Non-MAUI hosts can call services.AddMauiLocalStore(...) or LocalStore.Open(...).",
+        text: "Package ID: Plugin.Maui.LocalStore. Current package is 1.1.1 on nuget.org and GitHub Packages. Host registration is UseMauiLocalStore. Non-MAUI hosts can call services.AddMauiLocalStore(...) or LocalStore.Open(...).",
       },
       {
         type: "link",

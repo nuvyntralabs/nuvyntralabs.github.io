@@ -165,7 +165,7 @@ builder.Services.AddHttpForgeClient<IFieldApi>(client =>
       {
         type: "callout",
         title: "Platforms",
-        text: "UIKit, MVVMExpress, HttpForge, LocalStore, LeakAnalyser, VideoPipeline, and TlsPin target Android, iOS, Mac Catalyst, and Windows (MVVMExpress is single-window on Windows). Most gallery plugins are Android + iOS. Sibling adapters on MVVMExpress stay Android + iOS.",
+        text: "UIKit, MVVMExpress, HttpForge, LocalStore, LeakAnalyser, VideoPipeline, and TlsPin target Android, iOS, Mac Catalyst, and Windows (MVVMExpress is single-window on Windows). Most gallery plugins are Android + iOS. Sibling adapters on MVVMExpress stay Android + iOS. Current packs keep .NET 10 and add .NET 11. .NET 11 Android requires API 24. WPF, Avalonia, and WinUI hosts target net11.0. Uno keeps net10.0 and net11.0.",
       },
     ],
   },
@@ -220,7 +220,7 @@ builder.Services.AddHttpForgeClient<IFieldApi>(client =>
           "**Forms & lists.** `FormViewModel.Bind`, dirty confirm, `SectionHostView` in-place tabs, `SnapshotCollection`, `MvvmSearch`.",
           "**Auth & deep links.** `UseAuth<TChallenge>()` wraps `GuardedNavigator`. `UseSecureSessionAuth()` and `UseDeepLinks()` fail closed if the sibling is missing.",
           "**Modules & generators.** `IModule` / `AddModule<T>()`, `[Notify]`, `[RegisterView]`, `[PersistState]`, `[RequiresAuth]`. Analyzers MVVME001–003 and MVVME010–013.",
-          "**Scaffold.** `dotnet new mvvmexpress` / `mvvmexpress-page`, plus Visual Studio Code and Visual Studio Marketplace extensions pinned to 1.3.0.",
+          "**Scaffold.** `dotnet new mvvmexpress` / `mvvmexpress-page`, plus Visual Studio Code and Visual Studio Marketplace extensions at 1.3.1, which adds .NET 11 targets.",
         ],
       },
       {
@@ -246,7 +246,7 @@ builder.Services.AddHttpForgeClient<IFieldApi>(client =>
     blocks: [
       {
         type: "p",
-        text: "[Plugin.Maui.HttpForge](/packages/plugin-maui-httpforge/) 1.1.1 is the contract layer. Declare GET, POST, PUT, DELETE, PATCH, and HEAD as a C# interface. The source generator emits the HttpClient implementation at compile time — there is no runtime reflection request builder. It is a MauiEssentials-shaped subset of Refit for Android, iOS, Mac Catalyst, and Windows, not a drop-in Refit replacement.",
+        text: "[Plugin.Maui.HttpForge](/packages/plugin-maui-httpforge/) 1.1.2 is the contract layer. It keeps .NET 10 and adds .NET 11. Declare GET, POST, PUT, DELETE, PATCH, and HEAD as a C# interface. The source generator emits the HttpClient implementation at compile time — there is no runtime reflection request builder. It is a MauiEssentials-shaped subset of Refit for Android, iOS, Mac Catalyst, and Windows, not a drop-in Refit replacement.",
       },
       {
         type: "code",
@@ -528,7 +528,7 @@ var site = await api.GetSite(42);`,
             "[Observability](/packages/plugin-maui-observability/)",
           ],
           [
-            "Nuvyn CLI 1.2.0",
+            "Nuvyn CLI 1.2.1",
             "`nuvyn init` for a new host; `nuvyn adopt` attaches the slash chain to an existing MAUI app. Not a PackageReference.",
             "[Nuvyn](/toolkits/nuvyn/)",
           ],
@@ -538,12 +538,12 @@ var site = await api.GetSite(42);`,
             "[MauiDev](/toolkits/maui-dev/)",
           ],
           [
-            "Pulse CLI 1.0.1",
+            "Pulse CLI 1.0.2",
             "`UseMauiPulse()` plus `maui-pulse attach` for a live Plugin.Maui.* session view. Closed allow-list. Not a PackageReference for the CLI.",
             "[Pulse](/toolkits/maui-pulse/)",
           ],
           [
-            "NuvLoc CLI 1.1.2",
+            "NuvLoc CLI 1.1.3",
             "`nuvloc init` checks `i18n.json` and installs `/nuvloc.status` + `/nuvloc.translate`. `languages` must be BCP-47. The agent translates sibling `.resx` files. No vendor API key. Not a PackageReference.",
             "[NuvLoc](/toolkits/nuvloc/)",
           ],

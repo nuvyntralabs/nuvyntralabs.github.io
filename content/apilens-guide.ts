@@ -40,7 +40,7 @@ const gettingStartedSections: DocSection[] = [
       },
       {
         type: "callout",
-        title: "Version 0.1.0",
+        title: "Version 0.1.1",
         text: "Hosts are MVC and minimal APIs. Target framework is net11.0. Redis, OpenTelemetry export, and an AI explain layer are later packages in the same repository. They are not part of this version.",
       },
     ],
@@ -60,7 +60,7 @@ const gettingStartedSections: DocSection[] = [
       {
         type: "callout",
         title: "Publish is pipeline-only",
-        text: "0.1.0 is on nuget.org. CI packs net11.0 and pushes nupkg and snupkg to nuget.org and GitHub Packages. Do not dotnet nuget push from a local clone.",
+        text: "Current package version is 0.1.1. CI packs net11.0 and pushes nupkg and snupkg to nuget.org and GitHub Packages. Do not dotnet nuget push from a local clone.",
       },
       {
         type: "link",
@@ -343,13 +343,13 @@ const packageSections: DocSection[] = [
         type: "ul",
         items: [
           "A StackExchange.Redis probe that uses client profiling.",
-          "An optional OpenTelemetry exporter. Collection in 0.1.0 stays on DiagnosticSource and Activity.",
+          "An optional OpenTelemetry exporter. Collection stays on DiagnosticSource and Activity.",
           "An optional AI package that reads the existing explanation and does not collect its own data.",
         ],
       },
       {
         type: "p",
-        text: "Those packages stay in this repository when they exist. They are not extra products, and they are not part of 0.1.0.",
+        text: "Those packages stay in this repository when they exist. They are not extra products, and they are not part of 0.1.1.",
       },
     ],
   },
@@ -362,7 +362,7 @@ const limitSections: DocSection[] = [
     blocks: [
       {
         type: "p",
-        text: "0.1.0 times MVC and minimal API requests. SignalR, gRPC, and Blazor circuits are out of this version.",
+        text: "0.1.1 times MVC and minimal API requests. SignalR, gRPC, and Blazor circuits are out of this version.",
       },
       {
         type: "p",
@@ -447,7 +447,7 @@ const pages: ApiLensGuidePage[] = [
     slug: "packages",
     title: "Packages",
     description:
-      "Core, ASP.NET Core, EF Core, HTTP, and the embedded UI — and the probes that are not in 0.1.0.",
+      "Core, ASP.NET Core, EF Core, HTTP, and the embedded UI — and the probes that are not in 0.1.1.",
     href: `${apiLensDocsBase}/packages/`,
     kind: "docs",
     sections: packageSections,

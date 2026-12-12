@@ -124,7 +124,7 @@ export default async function PackagePage({ params }: PageProps) {
       <p className="mt-4 text-base leading-relaxed text-muted-foreground">{pkg.description}</p>
       {isSharedLibrary ? (
         <aside className="callout mt-6 px-4 py-3">
-          <p className="text-sm font-semibold text-foreground">0.1.1 is in source</p>
+          <p className="text-sm font-semibold text-foreground">0.1.2 is in source</p>
           <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
             This library is not on nuget.org yet. It targets <code className="code-inline">net8.0</code>,{" "}
             <code className="code-inline">net9.0</code>, <code className="code-inline">net10.0</code>, and{" "}
@@ -135,7 +135,7 @@ export default async function PackagePage({ params }: PageProps) {
       ) : null}
       {isMauiMvvm ? (
         <aside className="callout mt-6 px-4 py-3">
-          <p className="text-sm font-semibold text-foreground">1.3.0 — Phases 8–10 on the 1.0 SemVer lock</p>
+          <p className="text-sm font-semibold text-foreground">1.3.1 — .NET 11 targets; Phases 8–10 shipped in 1.3.0</p>
           <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
             Scaffold with <code>dotnet new mvvmexpress</code>, or install the{" "}
             <strong>MVVMExpress</strong> listings on the Visual Studio Code and Visual Studio Marketplaces.
@@ -403,7 +403,7 @@ export default async function PackagePage({ params }: PageProps) {
               <>
                 <code className="code-inline">NuvyntraLabs.NET.*</code> is a class library, not a{" "}
                 <code className="code-inline">Plugin.Maui.*</code> package. The install command applies
-                after 0.1.1 is published. Until then, reference the project in the hub submodule.
+                after 0.1.2 is published. Until then, reference the project in the hub submodule.
               </>
             ) : isDesktopHost ? (
               <>
@@ -591,7 +591,7 @@ dotnet new ${desktop.platform.appTemplate} -n MyApp`}</code>
                 <p className="font-semibold text-foreground">Getting started</p>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   {pkg.guides.integrationSummary ??
-                    "dotnet new mvvmexpress, install 1.3.0, first screen, UseNavigationPage vs UseShell, Playground clone, FakeNavigator / LeakProbe, forms, generators, and adapters."}
+                    "dotnet new mvvmexpress, install 1.3.1, first screen, UseNavigationPage vs UseShell, Playground clone, FakeNavigator / LeakProbe, forms, generators, and adapters."}
                 </p>
               </Link>
             </li>

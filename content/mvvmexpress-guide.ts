@@ -133,7 +133,7 @@ const introSections: DocSection[] = [
         type: "ul",
         items: [
           "Shipped in 1.3.0 means types exist and tests exist. Phases 1–10 plus UseAuth, one registration path, analyzers, modules, modal stack, sibling host adapters, and ILLink roots are complete.",
-          "1.0.0 is the SemVer lock. Public 1.x APIs stay source-compatible; breaking changes wait for 2.0.0. Current packages are 1.3.0 (library, templates, and Marketplace IDE wrappers aligned). Known limitations are accepted 1.0 scope — hardware RSS and a production post-mortem stay manual reports.",
+          "1.0.0 is the SemVer lock. Public 1.x APIs stay source-compatible; breaking changes wait for 2.0.0. Current packages are 1.3.1, which adds .NET 11 targets. Marketplace IDE wrappers match 1.3.1. The dotnet new scaffold still references the 1.3.0 packages. Known limitations are accepted 1.0 scope — hardware RSS and a production post-mortem stay manual reports.",
           "Type names stay unique so CommunityToolkit.Mvvm or Prism can sit in the same app if you need them.",
         ],
       },
@@ -897,7 +897,7 @@ if (ok)
         blocks: [
           {
             type: "p",
-            text: "Plugin.Maui.MVVMExpress.Validation targets net10.0 and depends on Core only. DataAnnotationsValidator is the default. FluentValidation is an adapter the app may add — it is not a PackageReference of the Validation package. 1.3.0 also roots Core forms, Navigation, Dialogs, and Pagination in ILLink descriptors.",
+            text: "Plugin.Maui.MVVMExpress.Validation targets net10.0 and net11.0 and depends on Core only. DataAnnotationsValidator is the default. FluentValidation is an adapter the app may add — it is not a PackageReference of the Validation package. 1.3.0 also roots Core forms, Navigation, Dialogs, and Pagination in ILLink descriptors.",
           },
           {
             type: "code",
@@ -1179,7 +1179,7 @@ static WeakReference CreateAndDispose()
           },
           {
             type: "code",
-            code: `<PackageReference Include="Plugin.Maui.MVVMExpress.SourceGenerators" Version="1.3.0" PrivateAssets="all" />
+            code: `<PackageReference Include="Plugin.Maui.MVVMExpress.SourceGenerators" Version="1.3.1" PrivateAssets="all" />
 
 builder.UseMvvmExpress(o => o
     .UseNavigationPage()
@@ -1224,7 +1224,7 @@ services.AddGeneratedViewModels(); // optional explicit call`,
     slug: "roadmap",
     title: "Roadmap",
     description:
-      "Phases 1–10 are shipped in 1.3.0. 1.0.0 is the SemVer lock. Library, templates, and Marketplace IDE wrappers are aligned at 1.3.0.",
+      "Phases 1–10 are shipped in 1.3.0. 1.0.0 is the SemVer lock. 1.3.1 adds .NET 11 targets. Marketplace IDE wrappers match 1.3.1. The dotnet new scaffold still references the 1.3.0 packages.",
     sections: [
       {
         id: "versions",
@@ -1232,7 +1232,7 @@ services.AddGeneratedViewModels(); // optional explicit call`,
         blocks: [
           {
             type: "p",
-            text: "1.0.0 is the SemVer lock. Public 1.x APIs stay source-compatible; 1.1.0+ may add surfaces; breaking changes wait for 2.0.0. Current public packages are 1.3.0. Phases 8–10 shipped together in 1.3.0 (1.1.0 and 1.2.0 were not published as separate nupkgs). Shipped 0.6.1 APIs plus UseAuth<TChallenge>() are the contract. From 0.6.1-preview, install without --prerelease and replace GuardedNavigator reconstruction with UseAuth.",
+            text: "1.0.0 is the SemVer lock. Public 1.x APIs stay source-compatible; 1.1.0+ may add surfaces; breaking changes wait for 2.0.0. Current public packages are 1.3.1. Phases 8–10 shipped together in 1.3.0 (1.1.0 and 1.2.0 were not published as separate nupkgs). Shipped 0.6.1 APIs plus UseAuth<TChallenge>() are the contract. From 0.6.1-preview, install without --prerelease and replace GuardedNavigator reconstruction with UseAuth.",
           },
           {
             type: "table",
@@ -1250,7 +1250,8 @@ services.AddGeneratedViewModels(); // optional explicit call`,
               ["1.0.2", "Library, templates, and IDE extensions aligned"],
               ["1.1.0", "Phase 8 — one path, [NotifyDependsOn], CT interop, MVVME001–003 (shipped inside 1.3.0)"],
               ["1.2.0", "Phase 9 — Shell parity, modules, modal stack, sibling adapters (shipped inside 1.3.0)"],
-              ["1.3.0", "Phase 10 — analyzers, ILLink, contract tests — current"],
+              ["1.3.0", "Phase 10 — analyzers, ILLink, contract tests"],
+              ["1.3.1", "Adds .NET 11 targets alongside .NET 10 — current"],
             ],
           },
         ],

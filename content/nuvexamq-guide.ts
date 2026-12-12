@@ -45,7 +45,7 @@ const docPages: Omit<NuvexaMqGuidePage, "sections">[] = [
     slug: "reference",
     title: "Technical reference",
     description:
-      "Service model, listeners, process configuration, streams, consumers, exchanges, on-disk layout, wire protocol, management HTTP API, and the limits of 0.1.1.",
+      "Service model, listeners, process configuration, streams, consumers, exchanges, on-disk layout, wire protocol, management HTTP API, and the limits of 0.1.2.",
     href: `${nuvexaMqDocsBase}/`,
     source: "technical-reference.md",
   },

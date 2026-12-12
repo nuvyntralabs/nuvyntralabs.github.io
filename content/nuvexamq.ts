@@ -4,7 +4,7 @@ export const nuvexaMqDocsBase = "/nuvexamq/docs";
 export const nuvexaMq = {
   name: "NuvexaMQ",
   title: "NuvexaMQ",
-  version: "0.1.1",
+  version: "0.1.2",
   license: "MIT",
   author: "Niladri Prasad Padhy / Nuventra",
   github: "https://github.com/nuvyntralabs/NuvexaMQ",
@@ -13,7 +13,7 @@ export const nuvexaMq = {
   description:
     "Single-node durable message broker. Install the server package, then publish and consume through the NuvexaMQ data port from the language samples. Virtual hosts, users, permissions, exchanges, queues, bindings, and policies follow the RabbitMQ model. The bytes on the socket are NuvexaMQ frames.",
   abstract:
-    "NuvexaMQ 0.1.1 stores every message in one append-only log. A queue, a pub/sub fan-out, and a replayable stream are three ways to read that log. An acknowledged publish is on disk. The installer ships the broker and the desktop app for Windows, macOS, and Linux. Applications open TCP 5761 and exchange NuvexaMQ frames. The server, engine, and protocol projects are not NuGet packages.",
+    "NuvexaMQ 0.1.2 stores every message in one append-only log. A queue, a pub/sub fan-out, and a replayable stream are three ways to read that log. An acknowledged publish is on disk. The installer ships the broker and the desktop app for Windows, macOS, and Linux. Applications open TCP 5761 and exchange NuvexaMQ frames. The server, engine, and protocol projects are not NuGet packages.",
   tags: [
     "Message broker",
     "Durable log",

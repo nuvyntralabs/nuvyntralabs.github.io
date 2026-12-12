@@ -205,7 +205,7 @@ TearDown.SetSuppress(nav, true);`,
     blocks: [
       {
         type: "p",
-        text: "Version 1.0.1. Target frameworks keep .NET 10 and add .NET 11: net10.0 and net11.0, net10.0-android (API 21+) and net11.0-android (API 24+), net10.0-ios and net11.0-ios (iOS 15+), net10.0-maccatalyst and net11.0-maccatalyst (15+), and net10.0-windows and net11.0-windows (10.0.17763+; the Windows TFMs are included when the package is packed on Windows).",
+        text: "Version 1.0.2. Target frameworks keep .NET 10 and add .NET 11: net10.0 and net11.0, net10.0-android (API 21+) and net11.0-android (API 24+), net10.0-ios and net11.0-ios (iOS 15+), net10.0-maccatalyst and net11.0-maccatalyst (15+), and net10.0-windows and net11.0-windows (10.0.17763+; the Windows TFMs are included when the package is packed on Windows).",
       },
       {
         type: "link",

@@ -139,7 +139,7 @@ Next
         group: "Create",
         purpose: "Print the installed CLI version",
         usage: "nuvyn version",
-        sample: "NuvyntraLabs.Nuvyn.Cli 1.2.0",
+        sample: "NuvyntraLabs.Nuvyn.Cli 1.2.1",
       },
       {
         name: "nuvyn update",
@@ -229,6 +229,7 @@ nuvyn --no-update-check version`,
       },
     ],
     releaseNotes: [
+      "1.2.1. The CLI targets net11.0. Generated hosts keep net10.0 and add net11.0 for Android, iOS, Mac Catalyst, and Windows.",
       "1.2.0. nuvyn adopt attaches the slash chain to an existing MAUI app. Writes .nuvyn/, skills, and adopt-report.md only. check skips HostProof when mode is adopt.",
       "1.1.1. When maui-dev doctor returns findings (exit 1), say it found issues. Do not phrase a successful run as exited 1.",
       "1.1.0. nuvyn init / nuvyn check compose maui-dev doctor --path when MauiDev is on PATH (no --no-update-check forwarded).",
@@ -761,6 +762,7 @@ maui-dev package --validate`,
       },
     ],
     releaseNotes: [
+      "1.2.4. The CLI targets net11.0. The VS Code extension version matches Directory.Build.props.",
       "1.2.2. Interactive 4-hour nuget.org update check. --no-update-check skips it; 1.2.1 treated that flag as unknown.",
       "1.2.1. PackageProjectUrl and docs links point at https://nuvyntralabs.github.io/toolkits/maui-dev/.",
       "1.2.0. publish --validate (store ApplicationId / CFBundleIdentifier, iOS privacy manifest). --push is rejected.",
@@ -1003,6 +1005,7 @@ nuvloc --no-update-check version`,
       },
     ],
     releaseNotes: [
+      "1.1.3. The CLI targets net11.0.",
       "1.1.2. Reject invalid language codes in i18n.json and --lang (BCP-47 only, such as es or pt-BR). Canonicalize culture names (PT-br → pt-BR). Underscores fail with a hyphen hint. --lang not in i18n.json exits 2.",
       "1.1.1. CI matches other Labs CLIs: version alignment → NuGet check → tests → pack → publish (NUGET_KEY_NUVLOC only). PackageProjectUrl is this toolkit page.",
       "1.1.0. platform accepts maui, wpf, winui, avalonia, and uno. Shared .nuvloc/reference/dotnet-resx.md. WinUI / Uno PRI .resw remains out of scope.",
@@ -1055,7 +1058,7 @@ nuvloc --no-update-check version`,
         usage: `maui-pulse attach --package com.test.androidapp --android --port 7878
 maui-pulse attach --package com.test.ios --ios --port 7878 --no-update-check
 adb reverse tcp:7878 tcp:7878   # USB Android, then attach`,
-        sample: `maui-pulse 1.0.1  attach  com.test.androidapp  android  :7878
+        sample: `maui-pulse 1.0.2  attach  com.test.androidapp  android  :7878
 session 8f2a
 
 NETWORK   Plugin.Maui.NetworkMonitor      captive portal
@@ -1099,7 +1102,7 @@ maui-pulse listen --package com.test.androidapp --android --stdin --once --forma
         purpose: "Copy known plugin files from --from. --adb only prints how to copy",
         usage: `maui-pulse pull --package com.test.androidapp --from ./device-files --out ./pulled
 maui-pulse pull --package com.test.androidapp --from ./device-files --adb`,
-        sample: `maui-pulse 1.0.1  pull  com.test.androidapp
+        sample: `maui-pulse 1.0.2  pull  com.test.androidapp
 
 Copied
   plugin.maui.jobqueue.db3
@@ -1115,7 +1118,7 @@ Skipped
         group: "Files",
         purpose: "Read-only JobQueue / RetryQueue *.db3 inspector. Does not drain",
         usage: "maui-pulse queues --package com.test.androidapp --from ./pulled",
-        sample: `maui-pulse 1.0.1  queues  com.test.androidapp
+        sample: `maui-pulse 1.0.2  queues  com.test.androidapp
 
 JobQueue  plugin.maui.jobqueue.db3
   pending  2
@@ -1128,7 +1131,7 @@ RetryQueue  — file missing`,
         group: "Files",
         purpose: "Read-only OfflineSync offlinesync.db3 inspector",
         usage: "maui-pulse sync --package com.test.androidapp --from ./pulled",
-        sample: `maui-pulse 1.0.1  sync  com.test.androidapp
+        sample: `maui-pulse 1.0.2  sync  com.test.androidapp
 
 OfflineSync  offlinesync.db3
   pending   3
@@ -1139,7 +1142,7 @@ OfflineSync  offlinesync.db3
         group: "Files",
         purpose: "Zip allow-listed files plus manifest.json",
         usage: "maui-pulse incident --package com.test.androidapp --from ./pulled --out incident.zip",
-        sample: `maui-pulse 1.0.1  incident  com.test.androidapp
+        sample: `maui-pulse 1.0.2  incident  com.test.androidapp
 
 Wrote incident.zip
   plugin.maui.jobqueue.db3
@@ -1152,7 +1155,7 @@ Wrote incident.zip
         group: "Files",
         purpose: "Print the installed CLI version",
         usage: "maui-pulse version",
-        sample: "Plugin.Maui.Pulse.Cli 1.0.1",
+        sample: "Plugin.Maui.Pulse.Cli 1.0.2",
         notes: "No --package required.",
       },
     ],
@@ -1238,6 +1241,7 @@ maui-pulse version`,
       },
     ],
     releaseNotes: [
+      "1.0.2. The CLI targets net11.0. The host keeps net10.0 and adds net11.0. maui-pulse prints 1.0.2.",
       "1.0.1. Host and CLI aligned. Host packs snupkg so nuget.org matches other Plugin.Maui.* libraries. CLI still omits snupkg.",
       "1.0.0. UseMauiPulse() Debug sink plus maui-pulse attach, listen, pull, queues, sync, incident, and version.",
       "1.0.0. Nine closed lanes. Unknown sources dropped. Interactive 4-hour nuget.org update check shared with maui-dev, nuvyn, and maui-perf.",

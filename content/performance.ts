@@ -174,7 +174,7 @@ report.Memory.Pressure;`,
     blocks: [
       {
         type: "p",
-        text: "Version 1.0.8. Target frameworks keep .NET 10 and add .NET 11: net10.0 and net11.0, net10.0-android (API 21+) and net11.0-android (API 24+), net10.0-ios and net11.0-ios (iOS 15+). Mac Catalyst and Windows are not primary targets. net10.0 and net11.0 without an OS TFM are for shared code and tests — native APIs typically throw FeatureNotSupported.",
+        text: "Version 1.0.9. Target frameworks keep .NET 10 and add .NET 11: net10.0 and net11.0, net10.0-android (API 21+) and net11.0-android (API 24+), net10.0-ios and net11.0-ios (iOS 15+). Mac Catalyst and Windows are not primary targets. net10.0 and net11.0 without an OS TFM are for shared code and tests — native APIs typically throw FeatureNotSupported.",
       },
       {
         type: "table",

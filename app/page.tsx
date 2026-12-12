@@ -243,7 +243,7 @@ export default function HomePage() {
           className="glass-card focusable mt-4 block p-6 transition duration-300 hover:-translate-y-1 hover:shadow-lift"
         >
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-lavender-500">
-            Plugin.Maui.LocalStore · 1.1.0
+            Plugin.Maui.LocalStore · 1.1.1
           </p>
           <h2 className="mt-3 font-display text-xl font-semibold text-foreground">
             Room-style MAUI local store

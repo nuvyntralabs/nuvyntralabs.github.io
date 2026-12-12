@@ -46,6 +46,22 @@ export default function GettingStartedPage() {
           <TwoStarts className="mt-6 grid gap-4" />
         </section>
         <aside className="callout mb-12 px-4 py-3">
+          <p className="text-sm font-semibold text-foreground">.NET 11</p>
+          <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+            Current packs keep .NET 10 and add .NET 11. A library that listed only{" "}
+            <code className="code-inline">net10.0</code> now lists{" "}
+            <code className="code-inline">net11.0</code>. Multi-targeted libraries keep each .NET 10 TFM and
+            add the matching .NET 11 TFM, including Android, iOS, Mac Catalyst, and Windows. .NET 11 Android
+            requires API 24. .NET 10 Android stays on its previous floor. WPF, Avalonia, and WinUI hosts
+            target <code className="code-inline">net11.0</code>. Uno keeps .NET 10 and .NET 11. Shared
+            libraries also keep <code className="code-inline">net8.0</code> and{" "}
+            <code className="code-inline">net9.0</code> and are now 0.1.2. NuvexaDB 1.0.8 adds{" "}
+            <code className="code-inline">net11.0</code> beside net8.0, net9.0, and net10.0. The CLIs
+            (nuvyn 1.2.1, maui-dev 1.2.4, nuvloc 1.1.3, maui-pulse 1.0.2) target{" "}
+            <code className="code-inline">net11.0</code>.
+          </p>
+        </aside>
+        <aside className="callout mb-12 px-4 py-3">
           <p className="text-sm font-semibold text-foreground">Looking for the embedded database?</p>
           <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
             NuvexaDB is a separate product — one .nvx file, NQL, and native SDKs. Start at the{" "}
@@ -102,7 +118,7 @@ export default function GettingStartedPage() {
         <aside className="callout mb-12 px-4 py-3">
           <p className="text-sm font-semibold text-foreground">Looking for a shared .NET helper?</p>
           <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-            Guard, DataMask, TimeKit, Identifiers, Result, and ObjectKit are hub libraries at 0.1.1.
+            Guard, DataMask, TimeKit, Identifiers, Result, and ObjectKit are hub libraries at 0.1.2.
             They target <code className="code-inline">net8.0</code>, <code className="code-inline">net9.0</code>,{" "}
             <code className="code-inline">net10.0</code>, and <code className="code-inline">net11.0</code>. They are not on nuget.org yet, and they are not{" "}
             <code className="code-inline">Plugin.Maui.*</code> packages. Filter the catalog by Shared libraries,
@@ -253,7 +269,7 @@ dotnet add package Plugin.Maui.MVVMExpress.Core`}</code>
               MVVMExpress for MAUI
             </Link>
             {" "}
-            1.3.0. Scaffold with{" "}
+            1.3.1. Scaffold with{" "}
             <Link
               href="/packages/plugin-maui-mvvmexpress/docs/templates/"
               className="text-link"

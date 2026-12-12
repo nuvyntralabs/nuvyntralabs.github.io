@@ -71,7 +71,7 @@ const avalonia: DesktopMvvmPlatform = {
   tags: ["Avalonia", "MVVM", "ViewModel", "C#", "Windows", "macOS", "Linux", "VS Code", "Visual Studio"],
   subtitle: "Modular MVVM for Avalonia — ViewModels, async state, Frame host, dialogs",
   description:
-    "A modular MVVM framework for Avalonia on .NET 10: observable models, async commands, bindable AsyncState, lifecycle-aware cancellation, typed Frame navigation, dialogs, overlay toast, validation, pagination, forms, and a testing package. 1.0.0 is the first stable Avalonia family — independent of Plugin.Maui.MVVMExpress and Plugin.Wpf.MVVMExpress, with the same Core contract and no Shell host.",
+    "A modular MVVM framework for Avalonia on .NET 11: observable models, async commands, bindable AsyncState, lifecycle-aware cancellation, typed Frame navigation, dialogs, overlay toast, validation, pagination, forms, and a testing package. 1.0.0 is the first stable Avalonia family — independent of Plugin.Maui.MVVMExpress and Plugin.Wpf.MVVMExpress, with the same Core contract and no Shell host.",
   abstract:
     "Avalonia MVVMExpress is the application shell for production Avalonia apps on Windows, macOS, and Linux. CommunityToolkit.Mvvm covers properties and commands, and ReactiveUI covers observable pipelines. A desktop app often needs both plus bindable async state, lifecycle-aware cancellation, and typed Frame navigation — without taking overlapping frameworks. Core targets net11.0 and does not reference Avalonia or MAUI. Host / Navigation / Dialogs also target net11.0. Current NuGet is 1.0.2. Scaffold with Plugin.Avalonia.MVVMExpress.Templates (dotnet new avalonia-mvvmexpress / avalonia-mvvmexpress-page), or install the Avalonia MVVMExpress listings on the Visual Studio Code and Visual Studio Marketplaces. This is not Plugin.Maui.MVVMExpress or Plugin.Wpf.MVVMExpress: there is no PackageReference between the families. UseAvaloniaMvvmExpress registers AvaloniaDispatcherMainThread and AvaloniaWindowContext. UseFrameNavigation maps ViewModels onto Plugin.Avalonia.MVVMExpress.Controls.Frame named NavigationHost. UseAuth<TChallenge>() wraps GuardedNavigator. Toasts draw on an overlay — never Window.Content. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth are out of 1.0.",
   capabilities: [
@@ -92,6 +92,7 @@ const avalonia: DesktopMvvmPlatform = {
     "VS Code (Create New App / Add Page) and Visual Studio 2022+ (Tools → Avalonia MVVMExpress; File → New → Project) Marketplace wrappers.",
   ],
   releaseNotes: [
+    "1.0.2. Adds .NET 11. Core and Host, Navigation, and Dialogs target net11.0.",
     "1.0.1. Host / Navigation / Dialogs / Templates README files pack as real markdown so nuget.org renders them. IDE extensions pin the 1.0.1 template pack.",
     "1.0.0. First stable Avalonia family. Frame host, modal Window dialogs, overlay toasts, validation, pagination, templates, and Visual Studio Code / Visual Studio wrappers.",
     "Independent of Plugin.Maui.MVVMExpress and Plugin.Wpf.MVVMExpress. Core contract aligns with MAUI 1.3; a ViewModel ports with a namespace swap. Breaking changes wait for 2.0.0.",
@@ -180,7 +181,7 @@ const uno: DesktopMvvmPlatform = {
   tags: ["Uno Platform", "WinUI", "MVVM", "ViewModel", "C#", "Windows", "VS Code", "Visual Studio"],
   subtitle: "Modular MVVM for Uno Platform — ViewModels, async state, Frame navigation, dialogs",
   description:
-    "A modular MVVM framework for Uno Platform on .NET 10: observable models, async commands, bindable AsyncState, lifecycle-aware cancellation, typed Frame navigation, ContentDialog, overlay toast, validation, pagination, forms, and a testing package. 1.0.0 is the first stable Uno family — independent of Plugin.Maui.MVVMExpress and Plugin.Wpf.MVVMExpress, with the same Core contract and no Shell host.",
+    "A modular MVVM framework for Uno Platform on .NET 10 and .NET 11: observable models, async commands, bindable AsyncState, lifecycle-aware cancellation, typed Frame navigation, ContentDialog, overlay toast, validation, pagination, forms, and a testing package. 1.0.0 is the first stable Uno family — independent of Plugin.Maui.MVVMExpress and Plugin.Wpf.MVVMExpress, with the same Core contract and no Shell host.",
   abstract:
     "Uno Platform MVVMExpress is the application shell for production Uno apps. CommunityToolkit.Mvvm covers properties and commands, Prism covers regions, and ReactiveUI covers observable pipelines. An Uno app often needs all three plus bindable async state, lifecycle-aware cancellation, and typed Frame navigation — without taking three overlapping frameworks. Core targets net10.0 and net11.0 and does not reference Uno or MAUI. Host / Navigation / Dialogs target net10.0 and net11.0, plus net10.0-desktop and net11.0-desktop. Current NuGet is 1.0.2. Scaffold with Plugin.Uno.MVVMExpress.Templates (dotnet new uno-mvvmexpress / uno-mvvmexpress-page), or install the Uno MVVMExpress listings on the Visual Studio Code and Visual Studio Marketplaces. This is not Plugin.Maui.MVVMExpress or Plugin.Wpf.MVVMExpress: there is no PackageReference between the families. UseUnoMvvmExpress registers UnoDispatcherMainThread and UnoWindowContext. UseFrameNavigation maps ViewModels onto a Frame named NavigationHost. UseAuth<TChallenge>() wraps GuardedNavigator. Dialogs use ContentDialog. Toasts draw on an overlay — never Window.Content. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth are out of 1.0.",
   capabilities: [
@@ -201,6 +202,7 @@ const uno: DesktopMvvmPlatform = {
     "VS Code (Create New App / Add Page) and Visual Studio 2022+ (Tools → Uno MVVMExpress; File → New → Project) Marketplace wrappers.",
   ],
   releaseNotes: [
+    "1.0.2. Adds .NET 11 alongside .NET 10, including net10.0-desktop and net11.0-desktop.",
     "1.0.1. Host / Navigation / Dialogs / Templates README files pack as real markdown so nuget.org renders them. IDE extensions pin the 1.0.1 template pack.",
     "1.0.0. First stable Uno Platform family. Frame navigation, ContentDialog, overlay toasts, validation, pagination, templates, and Visual Studio Code / Visual Studio wrappers.",
     "Independent of Plugin.Maui.MVVMExpress and Plugin.Wpf.MVVMExpress. Core contract aligns with MAUI 1.3; a ViewModel ports with a namespace swap. Breaking changes wait for 2.0.0.",
@@ -286,7 +288,7 @@ const winui: DesktopMvvmPlatform = {
   tags: ["WinUI", "WinUI 3", "Windows App SDK", "MVVM", "ViewModel", "C#", "Windows", "VS Code", "Visual Studio"],
   subtitle: "Modular MVVM for WinUI 3 — ViewModels, async state, Frame navigation, dialogs",
   description:
-    "A modular MVVM framework for native WinUI 3 on .NET 10: observable models, async commands, bindable AsyncState, lifecycle-aware cancellation, typed Frame navigation, ContentDialog, overlay toast, validation, pagination, forms, and a testing package. 1.0.0 is the first stable WinUI family — independent of Plugin.Maui.MVVMExpress and Plugin.Wpf.MVVMExpress, with the same Core contract and no Shell host.",
+    "A modular MVVM framework for native WinUI 3 on .NET 11: observable models, async commands, bindable AsyncState, lifecycle-aware cancellation, typed Frame navigation, ContentDialog, overlay toast, validation, pagination, forms, and a testing package. 1.0.0 is the first stable WinUI family — independent of Plugin.Maui.MVVMExpress and Plugin.Wpf.MVVMExpress, with the same Core contract and no Shell host.",
   abstract:
     "WinUI 3 MVVMExpress is the application shell for production native WinUI apps on Windows. CommunityToolkit.Mvvm covers properties and commands, Prism covers regions, and ReactiveUI covers observable pipelines. A desktop app often needs all three plus bindable async state, lifecycle-aware cancellation, and typed Frame navigation — without taking three overlapping frameworks. Core targets net11.0 and does not reference WinUI or MAUI. Host / Navigation / Dialogs target net11.0-windows10.0.19041.0. Current NuGet is 1.0.2. Scaffold with Plugin.WinUI.MVVMExpress.Templates (dotnet new winui-mvvmexpress / winui-mvvmexpress-page), or install the WinUI 3 MVVMExpress listings on the Visual Studio Code and Visual Studio Marketplaces. This is not Plugin.Maui.MVVMExpress or Plugin.Wpf.MVVMExpress: there is no PackageReference between the families. UseWinUIMvvmExpress registers DispatcherQueueMainThread and WinUIWindowContext. UseFrameNavigation maps ViewModels onto a Frame named NavigationHost. UseAuth<TChallenge>() wraps GuardedNavigator. Dialogs use ContentDialog. Toasts draw on an overlay — never Window.Content. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth are out of 1.0.",
   capabilities: [
@@ -307,6 +309,7 @@ const winui: DesktopMvvmPlatform = {
     "VS Code (Create New App / Add Page) and Visual Studio 2022+ (Tools → WinUI MVVMExpress; File → New → Project) Marketplace wrappers.",
   ],
   releaseNotes: [
+    "1.0.2. Moves the WinUI family onto .NET 11. Core targets net11.0. Host, Navigation, and Dialogs target net11.0-windows10.0.19041.0.",
     "1.0.1. Host / Navigation / Dialogs / Templates README files pack as real markdown so nuget.org renders them. IDE extensions pin the 1.0.1 template pack.",
     "1.0.0. First stable WinUI 3 family. Frame navigation, ContentDialog, overlay toasts, validation, pagination, templates, and Visual Studio Code / Visual Studio wrappers.",
     "Independent of Plugin.Maui.MVVMExpress and Plugin.Wpf.MVVMExpress. Core contract aligns with MAUI 1.3; a ViewModel ports with a namespace swap. Breaking changes wait for 2.0.0.",

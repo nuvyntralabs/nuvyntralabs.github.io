@@ -115,8 +115,9 @@ export const packages: PackageDoc[] = [
     "abstract": "MVVMExpress is the application shell for production MAUI apps on Android, iOS, Mac Catalyst, and Windows (single-window). CommunityToolkit.Mvvm covers properties and commands, Prism.Maui covers page navigation (not Shell), and ReactiveUI covers observable pipelines. A field or enterprise app often needs all three plus bindable async state, lifecycle-aware cancellation, and typed navigation — without taking three overlapping frameworks. Core targets net10.0 and net11.0 and does not reference MAUI. Current NuGet is 1.3.1: Phases 8–10 on the 1.0 SemVer lock. Scaffold with Plugin.Maui.MVVMExpress.Templates (dotnet new mvvmexpress / mvvmexpress-page), or install the MVVMExpress listings on the Visual Studio Code and Visual Studio Marketplaces — the extensions pin the same 1.3.1 pack. 1.0.0 remains the SemVer lock: UseAuth<TChallenge>() wraps GuardedNavigator, pages are constructed on IMainThread, UseNavigationPage and UseShell are equal hosts, generated [RegisterView] maps apply without a required Map callback, SectionHostView binds tabs in place, and SnapshotCollection loads a list once. Capability work (captive portal, HTTP cache, offline sync, form XAML, flags, deep links) stays in focused MauiEssentials plugins on Android and iOS; UseDeepLinks and UseSecureSessionAuth compose them and fail closed if the sibling is missing.",
     "version": "1.3.1",
     "releaseNotes": [
+      "1.3.1. Adds .NET 11 targets alongside .NET 10. Core stays free of MAUI. No API change.",
       "1.3.0. Phases 8–10. One registration path, [NotifyDependsOn], analyzers, CommunityToolkit ViewModel interop, IModule / AddModule, modal stack, UseDeepLinks / UseSecureSessionAuth, SectionHostView, MvvmSearch, ILLink roots, 1.0 contract tests.",
-      "Templates and Marketplace IDE wrappers pin Plugin.Maui.MVVMExpress.Templates 1.3.0.",
+      "Marketplace IDE wrappers are 1.3.1. The dotnet new scaffold still references the 1.3.0 packages.",
       "1.0.0 remains the SemVer lock. Public 1.x APIs stay source-compatible. Breaking changes wait for 2.0.0."
     ],
     "capabilities": [
@@ -149,7 +150,7 @@ export const packages: PackageDoc[] = [
       "integration": "/packages/plugin-maui-mvvmexpress/integration/",
       "comparison": "/packages/plugin-maui-mvvmexpress/comparison/",
       "technicalSummary": "ViewModels, commands, DI, messaging, NavigationPage or Shell, modules, chat host, forms, generators, analyzers, project template, IDE extensions, and the shipped 1.3.0 roadmap.",
-      "integrationSummary": "dotnet new mvvmexpress, VS Code or Visual Studio Marketplace extensions, install 1.3.0 into an existing app, first screen, UseNavigationPage vs UseShell, Playground clone, FakeNavigator / LeakProbe, forms, generators, and adapters."
+      "integrationSummary": "dotnet new mvvmexpress, VS Code or Visual Studio Marketplace extensions, install 1.3.1 into an existing app, first screen, UseNavigationPage vs UseShell, Playground clone, FakeNavigator / LeakProbe, forms, generators, and adapters."
     }
   },
   {
@@ -157,7 +158,7 @@ export const packages: PackageDoc[] = [
     "name": "Plugin.Wpf.MVVMExpress",
     "title": "MVVMExpress",
     "subtitle": "Modular MVVM for WPF — ViewModels, async state, Frame navigation, dialogs",
-    "description": "A modular MVVM framework for WPF on .NET 10: observable models, async commands, bindable AsyncState, lifecycle-aware cancellation, typed Frame navigation, dialogs, AdornerLayer toast, validation, pagination, forms, and a testing package. 1.0.0 is the first stable WPF family — independent of Plugin.Maui.MVVMExpress, with the same Core contract and no Shell host.",
+    "description": "A modular MVVM framework for WPF on .NET 11: observable models, async commands, bindable AsyncState, lifecycle-aware cancellation, typed Frame navigation, dialogs, AdornerLayer toast, validation, pagination, forms, and a testing package. 1.0.0 is the first stable WPF family — independent of Plugin.Maui.MVVMExpress, with the same Core contract and no Shell host.",
     "github": "https://github.com/nuvyntralabs/Plugin.Wpf.MVVMExpress",
     "nuget": "https://www.nuget.org/packages/Plugin.Wpf.MVVMExpress",
     "language": "C#",
@@ -175,6 +176,7 @@ export const packages: PackageDoc[] = [
     "abstract": "WPF MVVMExpress is the application shell for production WPF apps on Windows. CommunityToolkit.Mvvm covers properties and commands, Prism covers regions, and ReactiveUI covers observable pipelines. A desktop app often needs all three plus bindable async state, lifecycle-aware cancellation, and typed Frame navigation — without taking three overlapping frameworks. Core targets net11.0 and does not reference WPF or MAUI. Host / Navigation / Dialogs target net11.0-windows10.0.17763.0. Current NuGet is 1.0.1. Scaffold with Plugin.Wpf.MVVMExpress.Templates (dotnet new wpf-mvvmexpress / wpf-mvvmexpress-page), or install the WPF MVVMExpress listings on the Visual Studio Code and Visual Studio Marketplaces. This is not Plugin.Maui.MVVMExpress: there is no PackageReference between the families. UseWpfMvvmExpress registers DispatcherMainThread and WpfWindowContext. UseFrameNavigation maps ViewModels onto a Frame named NavigationHost. UseAuth<TChallenge>() wraps GuardedNavigator. Toasts draw on AdornerLayer. Source generators, Reactive, Shell, UseDeepLinks, and UseSecureSessionAuth are out of 1.0.",
     "version": "1.0.1",
     "releaseNotes": [
+      "1.0.1. Moves the WPF family onto .NET 11. Core targets net11.0. Host, Navigation, and Dialogs target net11.0-windows10.0.17763.0.",
       "1.0.0. First stable WPF family. Frame navigation, dialogs, validation, pagination, templates, and Visual Studio Code / Visual Studio wrappers.",
       "Templates and Marketplace IDE wrappers pin Plugin.Wpf.MVVMExpress.Templates 1.0.0.",
       "Independent of Plugin.Maui.MVVMExpress. Core contract aligns with MAUI 1.3; a ViewModel ports with a namespace swap. Breaking changes wait for 2.0.0."
@@ -261,6 +263,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.Geofence is a circular-region monitor for MAUI on Android and iOS. It is not a GPS tracker. GeoLocator answers where the device is now. This plugin answers when the user enters, exits, or dwells in up to 20 named regions. Android uses Play Services GeofencingClient. Regions persist across process death. iOS uses CLCircularRegion plus a location delegate. Invalid radius or empty ids fail closed.",
     "version": "1.1.1",
     "releaseNotes": [
+      "1.1.1. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.1.0. Android GeofencingClient + persist across process death. iOS enter/exit delegate. Raise() remains for samples.",
       "1.0.3. NuGet description and README / CHANGELOG / AGENTS / llms.txt aligned with the current API.",
       "1.0.2. nuget.org pack.",
@@ -296,6 +299,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.NetworkMonitor answers a question MAUI Connectivity cannot: does this device actually have public internet? It watches native path changes, classifies Wi-Fi versus cellular, and uses HTTP probes plus Android captive-portal signals to distinguish validated internet, hotel/airport sign-in pages, local-only networks, and true offline.",
     "version": "1.0.8",
     "releaseNotes": [
+      "1.0.8. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "Authors and MIT license metadata on the NuGet package. No API change."
     ],
     "capabilities": [
@@ -355,6 +359,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.JobQueue is a durable SQLite-backed task queue for MAUI. Jobs are registered by type, can require network, retry with backoff, and land in a dead-letter path when they exhaust attempts — so photo uploads and sync units survive app kills. It is not a local document store — use Plugin.Maui.LocalStore for Room-style CRUD.",
     "version": "1.0.9",
     "releaseNotes": [
+      "1.0.9. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.8. Documented pack artifact matches the shipped package. No API change."
     ],
     "capabilities": [
@@ -414,6 +419,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.DeviceSession provides device, installation, and analytics session identity for MAUI. Crash reports, sync batches, and API traces need a stable subject that is not the user's account and is not a raw advertising ID.",
     "version": "1.0.7",
     "releaseNotes": [
+      "1.0.7. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "IDs stay in Preferences. Set UseSecureStorage = true for a higher-assurance store. Identifiers are not secrets."
     ],
     "capabilities": [
@@ -476,7 +482,8 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.LocalStore is a Room-style abstract database layer for MAUI. The host sets StoreBackend (SQLite, NuvexaDB, Realm, LiteDB, DuckDB, SQLCipher, Firebird, LMDB, RocksDB, or LevelDB). Application code stays on InsertAsync / FindByIdAsync / ReplaceAsync / DeleteByIdAsync / FindAsync. 1.1 adds AutoMigrate + Map<T>, ILocalStore.QueryAsync / ExecuteAsync, and source-generated [StoreDao] interfaces. Some engines fall back to JSON files when the native library is missing. It is not JobQueue, OfflineSync, FileVault, or androidx.room.",
     "version": "1.1.1",
     "releaseNotes": [
-      "1.1.0. Current pack. Automatic engine migration (AutoMigrate, MigrateFrom, Map<T>, LocalStore.MigrateAsync). Raw SQL / NQL on ILocalStore.QueryAsync / ExecuteAsync (StoreQueryLanguage). Source-generated [StoreDao] implementations (GetDao<T>, AddMauiLocalStoreDao<T>).",
+      "1.1.1. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
+      "1.1.0. Automatic engine migration (AutoMigrate, MigrateFrom, Map<T>, LocalStore.MigrateAsync). Raw SQL / NQL on ILocalStore.QueryAsync / ExecuteAsync (StoreQueryLanguage). Source-generated [StoreDao] implementations (GetDao<T>, AddMauiLocalStoreDao<T>).",
       "1.0.1. Ten engines behind IStoreCollection<T>, platform table, and JSON fallback when a native library is missing. Sample uses the same OS TFMs as the library.",
       "1.0.0. First stable release. Host-selected SQLite or NuvexaDB, reserved StoreBackend values, StoreFilter / StoreQuery, and INuvexaLocalStore.ExecuteNqlAsync."
     ],
@@ -495,8 +502,8 @@ export const packages: PackageDoc[] = [
       "technical": "/packages/plugin-maui-local-store/docs/",
       "integration": "/packages/plugin-maui-local-store/integration/",
       "comparison": "/packages/plugin-maui-local-store/comparison/",
-      "technicalSummary": "1.1.0 pack, ten engines, AutoMigrate, QueryAsync, [StoreDao], platform table, and JSON fallback.",
-      "integrationSummary": "Install 1.1.0, UseMauiLocalStore, POCO + CRUD, filters, migrate, raw query, and generated DAOs.",
+      "technicalSummary": "1.1.1 pack adds .NET 11. 1.1.0 added AutoMigrate, QueryAsync, [StoreDao], the platform table, and JSON fallback.",
+      "integrationSummary": "Install 1.1.1, UseMauiLocalStore, POCO + CRUD, filters, migrate, raw query, and generated DAOs.",
       "comparisonSummary": "LocalStore vs a direct engine API, Android Room, OfflineSync, JobQueue, FileVault, and NuvexaDB."
     }
   },
@@ -699,6 +706,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.ApiResilience wraps MAUI HttpClient usage with retry, circuit breaking, an offline queue, and token-refresh cooperation so transient mobile networks do not surface as raw HttpRequestExceptions in the UI.",
     "version": "1.0.11",
     "releaseNotes": [
+      "1.0.11. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.10. Documented pack artifact matches the shipped package. No API change.",
       "Offline queue file is AES-256-GCM (EncryptQueue = true). PersistRequestBodies = false stores a redacted placeholder instead of POST/PUT bodies."
     ],
@@ -754,9 +762,9 @@ export const packages: PackageDoc[] = [
       "technical": "/packages/plugin-maui-httpforge/docs/",
       "integration": "/packages/plugin-maui-httpforge/integration/",
       "comparison": "/packages/plugin-maui-httpforge/comparison/",
-      "technicalSummary": "1.1.1 pack, 1.1.0 contract, query objects, streaming, compression, optional packages, analyzers, and what stays on sibling plugins.",
+      "technicalSummary": "1.1.2 pack adds .NET 11. The 1.1.0 contract, query objects, streaming, compression, optional packages, and analyzers are unchanged.",
       "integrationSummary": "Install 1.1.1, UseHttpForge, AddHttpForgeClient, and recipes for ApiResilience, ApiCache, SecureSession, and SmartUpload.",
-      "comparisonSummary": "HttpForge 1.1.1 vs Refit 15, hand-written HttpClient, ApiResilience, ApiCache, SecureSession, and SmartUpload."
+      "comparisonSummary": "HttpForge 1.1.2 vs Refit 15, hand-written HttpClient, ApiResilience, ApiCache, SecureSession, and SmartUpload."
     }
   },
   {
@@ -812,6 +820,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.FileVault stores files encrypted at rest on the device, with key protection and lifecycle controls. MediaPipeline can hand processed images to IMediaVault instead of writing plaintext JPEGs into app storage.",
     "version": "1.0.9",
     "releaseNotes": [
+      "1.0.9. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "Background lock always clears the in-memory master key. Prefer GetStatisticsAsync. RootDirectory stays inside the host-chosen folder. OnProtectionFailed reports platform protection failures."
     ],
     "capabilities": [
@@ -842,6 +851,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.MediaPipeline is a fluent media processing chain for MAUI. Capture from camera or gallery, then resize, compress, strip EXIF/GPS, bake orientation, watermark, blur or redact regions, encrypt with AES-256-GCM, and hand off to FileVault or SmartUpload. It is built for field photos that leave the device.",
     "version": "1.0.8",
     "releaseNotes": [
+      "1.0.8. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.7. Documented pack artifact matches the shipped package. No API change."
     ],
     "capabilities": [
@@ -874,6 +884,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.VideoPipeline is the video counterpart to MediaPipeline. Pick from camera or gallery, then apply MaxDuration, MaxResolution, and MaxBytes. Over-budget clips try an OS transcode (Android MediaCodec, iOS AVAssetExportSession). If the device cannot encode, the result is CannotTranscode. No FFmpeg. Encrypt(key) writes an AES-256-GCM .vault file. Handoff through UploadWith or StoreIn. Android, iOS, Mac Catalyst, and Windows.",
     "version": "1.1.1",
     "releaseNotes": [
+      "1.1.1. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.1.0. Thumbnail + OS transcode when over budget. Android transcode honors cancel and times out. No FFmpeg; CannotTranscode if the device cannot encode.",
       "1.0.3. NuGet description and README / CHANGELOG / AGENTS / llms.txt aligned with the current API.",
       "1.0.2. nuget.org pack.",
@@ -937,6 +948,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.FeatureFlags brings mobile-first feature flags and remote configuration to MAUI. Flags can target platform, version, and audience so a kill-switch or gradual rollout does not require a store resubmission for every experiment.",
     "version": "1.0.10",
     "releaseNotes": [
+      "1.0.10. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.9. Documented pack artifact matches the shipped package. No API change.",
       "RemoteUri must be https (RequireHttps = true). Optional SignatureKey verifies X-FeatureFlags-Signature as HMAC-SHA256 hex over the response body."
     ],
@@ -967,6 +979,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.DeepLinks unifies Android App Links, iOS Universal Links, custom schemes, and auth-restore so a single registration owns inbound URLs — including the return trip from a browser or identity provider.",
     "version": "1.0.7",
     "releaseNotes": [
+      "1.0.7. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "Empty Hosts / CustomSchemes reject incoming links unless PermissiveMode is true. http:// is rejected unless AllowInsecureHttp is true."
     ],
     "capabilities": [
@@ -997,6 +1010,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.Performance is a lightweight on-device profiler for MAUI on Android and iOS. It measures app startup, page timing, API latency, image loading, database operations, UI rendering, and memory so teams can see a scoreboard like 'App Startup 1.82 sec' without attaching a full IDE profiler in the field. 1.0.7 adds MauiProfile — an in-app wrapper for maui profile / Microsoft.Maui.ProfilingHelper — and the maui-perf dotnet tool (Plugin.Maui.Performance.Cli) so a startup .nettrace can stop on first frame or a named scenario. 1.0.8 adds the same 4-hour nuget.org update check as maui-dev and nuvyn. It is not a leak detector — use LeakAnalyser for WeakReference liveness after a page is popped.",
     "version": "1.0.9",
     "releaseNotes": [
+      "1.0.9. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.8. maui-perf asks every 4 hours on an interactive terminal whether to update from nuget.org. Skip with --no-update-check or NUVYNTRA_NO_UPDATE_CHECK=1. Cache shared with maui-dev and nuvyn.",
       "1.0.7. MauiProfile wraps maui profile / MauiProfilingHelper with first-frame, first-page, or named-scenario stop, marks, and command helpers.",
       "Plugin.Maui.Performance.Cli ships maui-perf at the same 1.0.8 version (android / ios aliases, 30s durations, official StartupComplete stopping events)."
@@ -1037,6 +1051,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.Diagnostics captures crashes, ANRs, unhandled exceptions, and breadcrumbs written just before failure. It is the crash pipeline Observability can export, complementary to AppHealth snapshots. Visual-tree leaks after navigation belong in LeakAnalyser — forward OnLeaked into breadcrumbs if you already use this plugin.",
     "version": "1.0.7",
     "releaseNotes": [
+      "1.0.7. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.6. Documented pack artifact matches the shipped package. No API change."
     ],
     "capabilities": [
@@ -1069,6 +1084,7 @@ export const packages: PackageDoc[] = [
     "version": "1.0.2",
     "prerelease": false,
     "releaseNotes": [
+      "1.0.2. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.1. No API change."
     ],
     "capabilities": [
@@ -1108,6 +1124,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.Observability is the umbrella telemetry layer for the NugetWorld MAUI plugins. UseMauiObservability() registers the pipeline and the seven plugins underneath it, then fans AppHealth, NetworkMonitor, ApiResilience, SmartUpload, OfflineSync, BackgroundTasks, DeviceSession, and crash events into one export path — any backend. LeakAnalyser stays standalone; forward OnLeaked into Diagnostics if you want those breadcrumbs on the same export path.",
     "version": "1.0.8",
     "releaseNotes": [
+      "1.0.8. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "Hub clones use sibling ProjectReferences (UseMonorepoRefs=true). A standalone clone uses pinned PackageReferences. Set UseMonorepoRefs=false to force NuGet packages in the hub."
     ],
     "capabilities": [
@@ -1166,6 +1183,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.AppReview owns review eligibility and the store listing — not binary updates. AppUpdate ships Play In-App Updates and App Store version checks. This plugin counts launches and days, honors a cooldown, then calls RequestAsync. Android uses Play Core ReviewManager on Play-installed builds; sideload / emulator returns Unavailable and the host can OpenStoreListingAsync. iOS uses SKStoreReviewController when eligible and iOSAppStoreId for the listing fallback. Shown means the OS was asked, not that the user rated.",
     "version": "1.1.1",
     "releaseNotes": [
+      "1.1.1. Adds .NET 11 targets. net10 Android still uses Play ReviewManager. net11 Android opens the Play store listing because Play Review bindings stop at net10.",
       "1.1.0. Android RequestAsync uses Play Core ReviewManager. Unavailable on sideload / missing Play.",
       "1.0.3. NuGet description and README / CHANGELOG / AGENTS / llms.txt aligned: iOS review UI, Android listing-only.",
       "1.0.2. nuget.org pack.",
@@ -1200,6 +1218,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.NetworkDiagnostics is an on-demand layered connectivity check for MAUI on Android and iOS. It is not a network monitor. NetworkMonitor watches the path (captive portal, Wi-Fi versus cellular). This plugin runs internet, DNS, gateway, TCP, TLS, HTTPS, API, and latency probes so a support screen can say 'internet is fine, the API is unreachable' instead of 'no connection'.",
     "version": "1.0.5",
     "releaseNotes": [
+      "1.0.5. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.4. Documented pack artifact matches the shipped package. No API change."
     ],
     "capabilities": [
@@ -1229,6 +1248,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.RetryQueue retries an operation that already failed — or might fail — so telemetry, analytics, orders, forms, payments, and sync calls are not lost after a 503, a timeout, or process death. It is not JobQueue. JobQueue is a typed work queue for jobs you plan to run. RetryQueue is a name plus a lambda (or registered handler) with a longer default backoff: 30 seconds, 2 minutes, 10 minutes.",
     "version": "1.0.6",
     "releaseNotes": [
+      "1.0.6. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.5. Documented pack artifact matches the shipped package. No API change."
     ],
     "capabilities": [
@@ -1258,6 +1278,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.ApiCache is a lightweight HTTP GET response cache for MAUI on Android and iOS. Resilience is not caching. ApiResilience retries and queues requests. This package remembers GET responses so list and detail screens stay fast offline and on flaky networks, with CacheFirst, NetworkFirst, StaleWhileRevalidate, NetworkOnly, and CacheOnly policies. UseApiCache and AddApiCache resolve when HttpClient is also registered.",
     "version": "1.0.6",
     "releaseNotes": [
+      "1.0.6. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.5. UseApiCache / AddApiCache resolve when HttpClient is also registered (constructor ambiguity fixed)."
     ],
     "capabilities": [
@@ -1347,6 +1368,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.SharePlus is a production share API for MAUI on Android and iOS. MAUI Share is a generic sheet, and file-share customization plus FileProvider setup still have open framework issues. SharePlus adds Title, Subject, MimeType, Preview, TargetApp, and TemporaryFileHandling, plus first-class targets for WhatsApp, Email, Messages, Files, Nearby Share, and AirDrop.",
     "version": "1.0.5",
     "releaseNotes": [
+      "1.0.5. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.4. Documented pack artifact matches the shipped package. No API change."
     ],
     "capabilities": [
@@ -1376,6 +1398,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.ClipboardPlus is a clipboard API for MAUI on Android and iOS that is significantly more useful than MAUI Clipboard. It supports ordinary text plus sensitive clips that are marked sensitive on the OS where that exists, stay off Universal Clipboard on iOS, and are cleared automatically when they expire. Apps also get HasText / HasImage / HasUri and a ContentChanged event with Self, External, or Cleared source.",
     "version": "1.0.5",
     "releaseNotes": [
+      "1.0.5. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.4. Documented pack artifact matches the shipped package. No API change."
     ],
     "capabilities": [
@@ -1405,6 +1428,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.DeviceInfoPlus is an application and device fingerprint plus hardware-capability snapshot for MAUI on Android and iOS. It is not a wrapper for MAUI DeviceInfo. One GetAsync() returns manufacturer, model, OS, screen, density, architecture, RAM, battery, tablet, and probes for NFC, Bluetooth, camera, biometric, GPS, and flash — the fields telemetry, diagnostics, feature targeting, and support tickets actually need.",
     "version": "1.0.5",
     "releaseNotes": [
+      "1.0.5. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.4. Documented pack artifact matches the shipped package. No API change."
     ],
     "capabilities": [
@@ -1434,6 +1458,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.NfcPlus is session-based NFC for MAUI on Android and iOS — not another 'scan a tag' wrapper. It exposes NDEF, tag IDs, read/write, foreground dispatch / reader sessions, and availability. A tag model carries IdHex, Text, Uri, Mime, IsWritable, and Technologies so retail, attendance, asset, and vehicle apps can look up a SKU or navigate a deep link from one read.",
     "version": "1.0.5",
     "releaseNotes": [
+      "1.0.5. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.4. Documented pack artifact matches the shipped package. No API change."
     ],
     "capabilities": [
@@ -1648,6 +1673,7 @@ export const packages: PackageDoc[] = [
     "abstract": "Plugin.Maui.KeyboardManager is soft-keyboard control for MAUI on Android and iOS. Hide, show, dismiss on tap outside, resize/pan/safe-area avoidance, visibility, height, and focus — without platform #if in every page. UseKeyboardManager is optional; Hide() works without it. Register when you want IME listeners, avoidance, and tap-outside wired at startup.",
     "version": "1.0.5",
     "releaseNotes": [
+      "1.0.5. Adds .NET 11 targets alongside .NET 10. .NET 11 Android requires API 24. No API change.",
       "1.0.4. Documented pack artifact matches the shipped package. No API change."
     ],
     "capabilities": [
@@ -1724,7 +1750,7 @@ export const packages: PackageDoc[] = [
     "name": "NuvyntraLabs.NET.Guard",
     "title": "Guard",
     "subtitle": "Null, empty, positive, and range checks at a public boundary",
-    "description": "Four argument checks that throw BCL exceptions and return the checked value. net8.0, net9.0, net10.0, and net11.0. Version 0.1.1 is in source and is not on nuget.org yet.",
+    "description": "Four argument checks that throw BCL exceptions and return the checked value. net8.0, net9.0, net10.0, and net11.0. Version 0.1.2 is in source and is not on nuget.org yet.",
     "github": "https://github.com/nuvyntralabs/NuvyntraLabs.NET.Guard",
     "nuget": null,
     "language": "C#",
@@ -1747,7 +1773,7 @@ export const packages: PackageDoc[] = [
     "name": "NuvyntraLabs.NET.DataMask",
     "title": "DataMask",
     "subtitle": "Mask a phone, PAN, card, or connection string before it is logged",
-    "description": "Static masking for phone, email, card, Aadhaar, PAN, GSTIN, JWT, API key, connection string, and named JSON properties. null returns an empty string. A value that does not match the expected shape is masked entirely. Version 0.1.1 is in source and is not on nuget.org yet.",
+    "description": "Static masking for phone, email, card, Aadhaar, PAN, GSTIN, JWT, API key, connection string, and named JSON properties. null returns an empty string. A value that does not match the expected shape is masked entirely. Version 0.1.2 is in source and is not on nuget.org yet.",
     "github": "https://github.com/nuvyntralabs/NuvyntraLabs.NET.DataMask",
     "nuget": null,
     "language": "C#",
@@ -1772,7 +1798,7 @@ export const packages: PackageDoc[] = [
     "name": "NuvyntraLabs.NET.TimeKit",
     "title": "TimeKit",
     "subtitle": "Business days, month and quarter bounds, Unix time, and IANA zones",
-    "description": "Weekend and business-day arithmetic, month and quarter bounds, Unix timestamps, and DateTimeOffset conversion to an IANA time zone. Version 0.1.1 is in source and is not on nuget.org yet.",
+    "description": "Weekend and business-day arithmetic, month and quarter bounds, Unix timestamps, and DateTimeOffset conversion to an IANA time zone. Version 0.1.2 is in source and is not on nuget.org yet.",
     "github": "https://github.com/nuvyntralabs/NuvyntraLabs.NET.TimeKit",
     "nuget": null,
     "language": "C#",
@@ -1796,7 +1822,7 @@ export const packages: PackageDoc[] = [
     "name": "NuvyntraLabs.NET.Identifiers",
     "title": "Identifiers",
     "subtitle": "PAN format, GSTIN checksum, Aadhaar Verhoeff, and IBAN mod-97",
-    "description": "Boolean checks for a PAN, a GSTIN checksum, an Aadhaar Verhoeff checksum, and an IBAN. None of the methods throw, and none of them mask. Version 0.1.1 is in source and is not on nuget.org yet.",
+    "description": "Boolean checks for a PAN, a GSTIN checksum, an Aadhaar Verhoeff checksum, and an IBAN. None of the methods throw, and none of them mask. Version 0.1.2 is in source and is not on nuget.org yet.",
     "github": "https://github.com/nuvyntralabs/NuvyntraLabs.NET.Identifiers",
     "nuget": null,
     "language": "C#",
@@ -1818,7 +1844,7 @@ export const packages: PackageDoc[] = [
     "name": "NuvyntraLabs.NET.Result",
     "title": "Result",
     "subtitle": "A success value or a typed error without throwing",
-    "description": "Result<T> and Result for a call that can fail without throwing. A page checks IsSuccess. Version 0.1.1 is in source and is not on nuget.org yet.",
+    "description": "Result<T> and Result for a call that can fail without throwing. A page checks IsSuccess. Version 0.1.2 is in source and is not on nuget.org yet.",
     "github": "https://github.com/nuvyntralabs/NuvyntraLabs.NET.Result",
     "nuget": null,
     "language": "C#",
@@ -1841,7 +1867,7 @@ export const packages: PackageDoc[] = [
     "name": "NuvyntraLabs.NET.ObjectKit",
     "title": "ObjectKit",
     "subtitle": "Source-generated structural copy and equality",
-    "description": "A source generator that emits Copy and equality for a partial class marked [Copyable]. There is no reflection fallback. Version 0.1.1 is in source and is not on nuget.org yet.",
+    "description": "A source generator that emits Copy and equality for a partial class marked [Copyable]. There is no reflection fallback. Version 0.1.2 is in source and is not on nuget.org yet.",
     "github": "https://github.com/nuvyntralabs/NuvyntraLabs.NET.ObjectKit",
     "nuget": null,
     "language": "C#",

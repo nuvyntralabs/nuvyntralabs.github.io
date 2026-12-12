@@ -16,7 +16,7 @@ export const httpForgeIntegrationDescription =
 
 export const httpForgeComparisonTitle = "HttpForge vs Refit and sibling HTTP plugins";
 export const httpForgeComparisonDescription =
-  "Compare HttpForge 1.1.1 with Refit 15, hand-written HttpClient, ApiResilience, ApiCache, SecureSession, and SmartUpload — and when to choose each.";
+  "Compare HttpForge 1.1.2 with Refit 15, hand-written HttpClient, ApiResilience, ApiCache, SecureSession, and SmartUpload — and when to choose each.";
 
 export const httpForgeTechnicalSections: DocSection[] = [
   {
@@ -269,7 +269,7 @@ settings.ContentSerializer = new XmlContentSerializer();`,
     blocks: [
       {
         type: "p",
-        text: "Version 1.1.1. Target frameworks keep .NET 10 and add .NET 11: net10.0 and net11.0, net10.0-android (API 21+) and net11.0-android (API 24+), net10.0-ios and net11.0-ios (iOS 15+), net10.0-maccatalyst and net11.0-maccatalyst (15+), and net10.0-windows10.0.19041.0 and net11.0-windows10.0.19041.0 (Windows 10.0.17763+). CI packs the Windows TFMs on windows-latest and merges them into the nupkg published from macOS. The 1.1.0 Refit-parity request surface is unchanged.",
+        text: "Version 1.1.2. Target frameworks keep .NET 10 and add .NET 11: net10.0 and net11.0, net10.0-android (API 21+) and net11.0-android (API 24+), net10.0-ios and net11.0-ios (iOS 15+), net10.0-maccatalyst and net11.0-maccatalyst (15+), and net10.0-windows10.0.19041.0 and net11.0-windows10.0.19041.0 (Windows 10.0.17763+). CI packs the Windows TFMs on windows-latest and merges them into the nupkg published from macOS. The 1.1.0 Refit-parity request surface is unchanged.",
       },
       {
         type: "link",

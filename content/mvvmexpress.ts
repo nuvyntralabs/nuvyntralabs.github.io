@@ -103,8 +103,8 @@ export const technicalSections: DocSection[] = [
     blocks: [
       {
         type: "callout",
-        title: "1.3.0",
-        text: "Current packages are 1.3.0 (2026-09-08). Phases 8–10 ship on the 1.0 SemVer lock (signed off 2026-09-02): public 1.x APIs stay source-compatible; breaking changes wait for 2.0.0. Phase 8 is one registration path — UseMvvmExpress + generated [RegisterView] / [Route] maps pages without a required Map callback — plus [NotifyDependsOn], CommunityToolkit ObservableObject interop, and MVVME001–003. Phase 9 is IModule / AddModule<T>(), PushModalAsync / PopModalAsync, UseDeepLinks / UseSecureSessionAuth (fail closed), SectionHostView, MvvmSearch, and CollectionBind.AsyncFetch. Phase 10 is MVVME010–013, ILLink roots for Core forms, Navigation, Dialogs, and Pagination, and 1.0 Contract.Tests. Templates and Marketplace IDE wrappers pin 1.3.0. UseAuth<TChallenge>() wraps GuardedNavigator. UseNavigationPage and UseShell are equal hosts; generated maps apply before an optional Map callback. Host / Navigation / Dialogs support Android, iOS, Mac Catalyst, and Windows as a single-window host. Sibling MauiEssentials adapters stay Android + iOS.",
+        title: "1.3.1",
+        text: "Current packages are 1.3.1. 1.3.1 adds .NET 11 targets alongside .NET 10. Phases 8–10 shipped in 1.3.0 on the 1.0 SemVer lock (signed off 2026-09-02): public 1.x APIs stay source-compatible; breaking changes wait for 2.0.0. Phase 8 is one registration path — UseMvvmExpress + generated [RegisterView] / [Route] maps pages without a required Map callback — plus [NotifyDependsOn], CommunityToolkit ObservableObject interop, and MVVME001–003. Phase 9 is IModule / AddModule<T>(), PushModalAsync / PopModalAsync, UseDeepLinks / UseSecureSessionAuth (fail closed), SectionHostView, MvvmSearch, and CollectionBind.AsyncFetch. Phase 10 is MVVME010–013, ILLink roots for Core forms, Navigation, Dialogs, and Pagination, and 1.0 Contract.Tests. Marketplace IDE wrappers are 1.3.1. The dotnet new scaffold still references the 1.3.0 packages. UseAuth<TChallenge>() wraps GuardedNavigator. UseNavigationPage and UseShell are equal hosts; generated maps apply before an optional Map callback. Host / Navigation / Dialogs support Android, iOS, Mac Catalyst, and Windows as a single-window host. Sibling MauiEssentials adapters stay Android + iOS.",
       },
       {
         type: "p",
@@ -443,8 +443,8 @@ export const integrationSections: DocSection[] = [
     blocks: [
       {
         type: "callout",
-        title: "1.3.0 project template",
-        text: "Current packages are 1.3.0. Install without --prerelease. Phases 8–10 are additive on the 1.0 SemVer lock: public 1.x APIs stay source-compatible; breaking changes wait for 2.0.0. Scaffold with Plugin.Maui.MVVMExpress.Templates, the VS Code or Visual Studio Marketplace listing, or add packages to an existing MAUI app. Generated [RegisterView] / [Route] maps pages from UseMvvmExpress — Map is optional.",
+        title: "1.3.1 project template",
+        text: "Current packages are 1.3.1 and add .NET 11 targets. Install without --prerelease. Phases 8–10 are additive on the 1.0 SemVer lock: public 1.x APIs stay source-compatible; breaking changes wait for 2.0.0. Scaffold with Plugin.Maui.MVVMExpress.Templates, the VS Code or Visual Studio Marketplace listing, or add packages to an existing MAUI app. Generated [RegisterView] / [Route] maps pages from UseMvvmExpress — Map is optional.",
       },
       {
         type: "link",

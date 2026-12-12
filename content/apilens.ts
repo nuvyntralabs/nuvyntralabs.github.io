@@ -5,7 +5,7 @@ export const apiLens = {
   name: "ApiLens",
   title: "ApiLens",
   packageId: "NuvyntraLabs.NET.ApiLens",
-  version: "0.1.0",
+  version: "0.1.1",
   license: "MIT",
   author: "Niladri Prasad Padhy",
   github: "https://github.com/nuvyntralabs/NuvyntraLabs.NET.ApiLens",

@@ -48,7 +48,7 @@ export default function UiKitPage() {
           Lifted fills, hairline strokes, accent glow, recessed fields, and richer chips / cards /
           overlays. Same 201 controls. New{" "}
           <code className="code-inline">NVChrome</code> recipes and derived tokens. Hosts that pin 1.5.x
-          keep compiling; they pick up the richer chrome on 1.6.0. Type scale, RTL, and{" "}
+          keep compiling; they pick up the richer chrome on 1.6.0. 1.6.1 adds .NET 11 targets alongside .NET 10. Type scale, RTL, and{" "}
           <code className="code-inline">TryHandleKey(&quot;Escape&quot;)</code> /{" "}
           <code className="code-inline">NVCommandPalette.TryHandleShortcut(&quot;Control+K&quot;)</code> stay.
         </p>
